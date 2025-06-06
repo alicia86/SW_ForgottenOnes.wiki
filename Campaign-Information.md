@@ -26,7 +26,7 @@ Our campaign will explore several key themes:
 *   **Posting Frequency:** To keep our shared story dynamic and engaging, we aim for players to post **at least once per day**. We understand real life happens, and communication about availability is key.
 *   **Overall Tone:** While the campaign may explore mature themes (such as trauma, loss, ethical dilemmas, and the darker aspects of power), the overall atmosphere is intended to be **"Light" to "Neutral."** The focus will be on mystery, adventure, hope, and the resilience of the sentient spirit, rather than pervasive grimness.
 *   **Player Agency:** Your choices matter. The direction of the story will be significantly influenced by the decisions your characters make.
-*   **System:** We are using the **Star Wars Saga Edition** ruleset primarily as a framework to support the narrative. Rules will be applied to facilitate storytelling rather than to dictate it rigidly.
+*   **System:** We are using the **Star Wars Saga Edition** ruleset primarily as a framework to support the narrative. Specific interpretations or modifications can be found in our [[House Rules & Rulings]].
 
 ## Communication & Conduct
 
@@ -36,8 +36,9 @@ Our campaign will explore several key themes:
 
 ## Getting Started
 
-*   If you're a new player, please ensure you have submitted your character concept in the [#Casting-Call](https://discord.com/channels/661388927734775859/1380194177173819392) channel as per the instructions in the welcome message.
+*   If you're a new player, please ensure you have submitted your character concept in the [#Casting-Call](https://discord.com/channels/661388927734775859/1380194177173819392) channel as per the instructions in the welcome message.  Guidance for this can be found on the [[Character Generation]] page.
 *   Familiarize yourself with the other sections of this Wiki as they are updated – particularly [[Characters]] and [[Worlds & Locations]] – to stay informed about our shared universe.
+*   Review the [[House Rules & Rulings]] to understand any campaign-specific mechanical adjustments.
 
 ---
 
