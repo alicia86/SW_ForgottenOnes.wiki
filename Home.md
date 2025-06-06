@@ -1,3 +1,4 @@
+![Forgotten Ones Logo](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/SW-Forgotten-Ones.png?raw=true)
 # Welcome to the Star Wars: Forgotten Ones Campaign Wiki!
 
 This Wiki is the living encyclopedia for our **Star Wars: Forgotten Ones** narrative roleplaying campaign. Here, you will find detailed information about the characters, locations, factions, technologies, and historical events that shape our unique journey through the Star Wars galaxy during the turbulent Rebellion Era.
@@ -13,21 +14,21 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
 **Key Sections:**
 
 *   **[[Characters]]**
-    *   [[Player Characters (The Forgotten Ones)|Player Characters]] - *Details on our protagonists (to be updated by players with GM approval as their memories return).*
-    *   [[Non-Player Characters (NPCs)|Non-Player Characters]] - *Profiles of significant allies, adversaries, and neutral parties encountered.*
+    *   Player Characters (The Forgotten Ones)|Player Characters - *Details on our protagonists (to be updated by players with GM approval as their memories return).*
+    *   Non-Player Characters (NPCs)|Non-Player Characters - *Profiles of significant allies, adversaries, and neutral parties encountered.*
         *   [[Notable Allies]]
         *   [[Notable Adversaries]]
         *   [[Neutral Parties & Persons of Interest]]
-*   **[[Factions & Organizations]]**
+*   **Factions & Organizations**
     *   [[Minor Factions & Groups]] - *Other notable groups encountered.*
-*   **[[Worlds & Locations]]**
+*   **Worlds & Locations**
     *   [[Kinooine System (Venture's Awakening Point)|Kinooine System]]
     *   [[Other Notable Systems & Planets]]
-*   **[[History & Lore]]**
+*   **History & Lore**
     *   [[The Glorious Purpose - Theories & Revelations|The Glorious Purpose]] - *What is known and speculated about the Protectors' ultimate goal.*
     *   [[Timeline of Known Galactic Events (Campaign Relevant)]]
     *   [[Lost Ages & Forgotten Histories (Relevant to PCs)]] - *Information pertaining to the PCs' original eras.*
-*   **[[Technology & Artifacts]]**
+*   **Technology & Artifacts**
     *   [[The Starship Venture (Eve AI)|The Venture & Eve AI]]
     *   [[Significant Artifacts & Devices]]
 *   **[[Campaign Information]]**
