@@ -33,7 +33,7 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
     *   [[Significant Artifacts & Devices]]
 *   **[[Campaign Information]]**
     *   [[House Rules & Rulings]]
-    *   [[Current Date & Time]]
+    *   [[Character Generation]]
     *   [[Session Summaries (Link to Chapter Logs Repo)|Session Summaries (External Link)]]
 
 ---
