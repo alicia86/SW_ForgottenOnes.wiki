@@ -1,4 +1,7 @@
-![Forgotten Ones Logo](/images/SW-Forgotten-Ones.png?raw=true)
+<p align="center" width="100%">
+    [[/images/SW-Forgotten-Ones.png|Forgotten Ones Logo]]
+</p>
+
 # Welcome to the Star Wars: Forgotten Ones Campaign Wiki!
 
 This Wiki is the living encyclopedia for our **Star Wars: Forgotten Ones** narrative roleplaying campaign. Here, you will find detailed information about the characters, locations, factions, technologies, and historical events that shape our unique journey through the Star Wars galaxy during the turbulent Rebellion Era.
