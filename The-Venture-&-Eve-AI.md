@@ -22,7 +22,7 @@ The starship known as the *Venture* is an enigma. First encountered by its curre
 *   **Defensive & Offensive Systems:** At the time of its rediscovery, most of the *Venture's* weapon systems and some defensive capabilities (like advanced shielding or cloaking) were offline or in need of significant repair and resources. Their full potential is yet to be determined.
 *   **Power Systems:** The ship seems designed to operate on minimal power for extended periods, with a primary reliance on its solar collectors for recharging when main power is low. Auxiliary power systems are robust.
 
-![Venture Deck Plan](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/maps/Venture_modified.jpg?raw=true)
+[[/images/maps/Venture_modified.jpg|Venture Deck Plan]]
 
 
 ## **The AI: "Eve"**
