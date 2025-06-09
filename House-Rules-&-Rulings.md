@@ -1,107 +1,76 @@
-# House Rules
+# House Rules & Rulings
 
-## Block/Deflect (Defend) 
+This page details all house rules and modifications to the standard Star Wars Saga Edition ruleset for this campaign.
 
-Defend replaces Block and Defent talents as separate abilities and combines them.
+## Character Options & Progression
 
-Defend can be used against a critical to take normal damage. The Use the Force check must meet or beat the total attack roll.
+### Backgrounds and Destiny
+This campaign uses a combination of the Background and Destiny systems.
+* A Destiny template will not be chosen at character creation.
+* Instead, you gain 1 Destiny Point at every odd-numbered character level (1, 3, 5, etc.).
+* You will also choose a Background from the Rebellion Era Sourcebook (p. 16) with the following modifications:
+    * Add all skills listed in your chosen Background to your class skill list.
+    * The **Event** background's bonus is applied as written.
+    * The **Occupation** background's competency bonus may be stacked with Skill Training (it can be applied to skills you are already trained in).
+    * The **Origin** background grants you Skill Training for free in one of the listed Background Skills.
 
-When using Force powers which require a standard action or full-round action in combat; allies of the target, if adjacent, may make an Attack of Opportunity against the Force user if one has not been take already by the ally that round. The target, however, may not make an Attack of Opportunity against the Force user.
+### Fractional Base Attack Bonus (BAB)
+For multiclassing, Base Attack Bonus will be calculated by adding the fractional values from each class. Classes with a three-quarters progression (such as Noble or Scoundrel) contribute +0.75 BAB per level.
+> *Example: A Scoundrel 3 / Noble 1 would have a total BAB of +3 (0.75 + 0.75 + 0.75 + 0.75), not +2.*
 
-*Example:* If Jedi Knight Juda Lurn attempted to use Force Grip on a Captain of the Guard (who is 4 squares away) while Juda was flanked by two of the guards, both guards would get an AoO on the Jedi. However, if Juda attempted to Force Grip one of the two guards, the other guard would get an AoO, but the victim of the Force Grip would not.
+### Athletics Skill Consolidation
+To streamline gameplay, the **Climb**, **Jump**, and **Swim** skills are consolidated into a single skill: **Athletics (Strength)**.
+* Athletics is considered a class skill for Jedi, Nobles, Scoundrels, Scouts, and Soldiers.
 
+### Consolidated Talents
+To streamline similar abilities, the following talents have been combined:
+* **Defend:** This single talent replaces the **Block** and **Deflect** talents. It can be taken multiple times, with each selection improving your defensive capabilities as if you had taken Block or Deflect.
+* **Battle Meditation:** This single talent replaces both the **Battle Meditation** and **Improved Battle Meditation** talents, combining their effects.
+* **Armored Defense Mastery:** This single talent replaces both the **Armored Defense** and **Improved Armored Defense** Soldier talents. The Imperial Knight's **Armor Mastery** talent is not in use.
 
-## Ammo Tracking 
+### Riposte and Redirect Talents
+* Talents that have Defend (or Block/Deflect) as a prerequisite, such as **Riposte** and **Redirect Shot**, are still taken individually.
+* **Riposte** (Knights of the Old Republic Campaign Guide, p. 25) can be used as a reaction **once per round** (instead of once per encounter).
+* **Improved Riposte** and **Improved Redirect Shot** (Knights of the Old Republic Campaign Guide, p. 39) can be used **once per encounter** (instead of once per turn).
 
-Since ammo is not being kept track of, use the following rule instead: When a natural 1 is rolled on an attack roll when using a weapon which contains a power cell or pack, then the weapon has become jammed or shorts out and the power source must be replaced with two swift action next round. This also includes any melee weapon, only lightsabers do not need a replacement. Instead it takes two swift actions next round to readjust the power settings and turn it back on.
+### Improved Skill Focus
+This feat is modified as follows:
+* **Prerequisites:** Character level 6th, Skill Focus in the desired skill.
+* Cannot be taken as a class bonus feat.
+* The benefit of **Improved Skill Focus** replaces the bonus from Skill Focus. It grants a competence bonus to the chosen skill equal to **2 + one-half your character level**.
 
-It is thus assumed that during down time a character has recharged his power pack or energy cell, or replaced a used one.
+### Retraining
+Sometimes you make a choice during character creation or advancement that you later regret. Every time you gain a level, you may retrain **one** of the following options.
 
+> **GM Notification:** All retraining choices must be cleared with the GM. A brief in-character reason for the change may be requested to ensure it fits the narrative.
 
-## Retraining
+* **Feat:** You can replace one feat with another, as long as you meet the prerequisites for the new feat. You cannot replace a feat if it is a prerequisite for another feat, talent, or ability you currently have.
+* **Talent:** You can replace one talent with another talent from the same class. You must meet any prerequisites for the new talent, and you cannot replace it if it's a prerequisite for another ability you have.
+* **Skill:** You can replace one trained skill with another trained skill from your class list. You cannot replace a skill if it is a prerequisite for another ability you have.
 
-(Notify GM when retraining and my be subject to scrutiny; in character reason for Retraining will be needed/requested)
+### Followers
+The rules for the **Follower** talent (Clone Wars Campaign Guide, p. 33) are not in use in this campaign.
 
-Sometimes you make decisions when you create or advance your character that you later regret. Perhaps a talent you chose isn't working with your character concept, or a feat never comes into play the way you anticipated.
+## Combat Rules
 
-Every time you gain a level, you can retrain your character: change one feat, talent, or skill selection you made previously. You can make only one change at each level.
+### Attacks of Opportunity vs. Force Powers
+When a Force-user uses a Force power that requires a standard or full-round action, any enemy adjacent to the Force-user (who is not the target of the power) may make an Attack of Opportunity. The target of the Force power itself may not make an Attack of Opportunity.
+> *Example: A Jedi attempts to use Force Grip on a distant Captain. Two guards are flanking the Jedi. Both guards get an Attack of Opportunity. If the Jedi instead targeted one of the flanking guards, only the *other* guard would get an Attack of Opportunity.*
 
-**Feat**: You can replace a feat with another feat. You must meet the prerequisites of the new feat. You can’t replace a feat if it’s a prerequisite for any other attribute you have. If you choose to replace a feat you gained as a class bonus, you must replace it with a feat from the bonus feat list for that class.
+## Equipment & Gear
 
-**Talent**: You can replace a talent with another talent from the same class. You must meet any prerequisites for that talent and you can't replace the talent of it is a prerequisite for another attribute.
+### Ammunition Tracking
+We will not be tracking individual power cells or ammunition counts. Instead, we use the following rule:
+* When you roll a natural 1 on an attack roll with a weapon that uses ammunition (including energy cells), the weapon jams or shorts out. It takes two swift actions on your next turn to clear the jam or replace the power pack. This applies to powered melee weapons as well.
+* Lightsabers do not jam, but on a natural 1, they short out and require two swift actions to readjust the power settings and reignite the blade.
+* It is assumed that characters recharge or replace all spent power packs during any downtime period.
 
-**Skill**: You can replace a trained skill with another trained skill from your class list. You can’t replace a skill if it’s required for any other attribute you have.
+## Destiny Unleashed
 
+Destiny Points may be spent as described in the Core Rulebook, and they can also be used to attempt cinematic actions that might otherwise be impossible under the standard rules.
 
-## Unleashed
+To use an Unleashed ability, the player states their proposed action and the number of Destiny Points they are willing to stake. The player can also suggest a serious consequence to lower the required Destiny Point cost. The GM will then either accept the offer or provide a counteroffer.
 
-Destiny Unleashed Destiny Points may be spent as normal, but they may also be used to attempt things that the character would otherwise be incapable of or that might not be permissible within the constraints of the rules.
-
-The player states their proposed action, then declares a number of Destiny Points they are willing to stake to make the action happen. They may also suggest one or more serious consequences that the action will have on the character in an attempt to reduce the amount of Destiny Points required.
-
-The GM then either accepts the offer or makes a counter offer which the player can in turn accept or refuse.
-
-If negotiation is successful the action occurs, the agreed amount of Destiny Points are spent, and any consequences agreed on are suffered by the character.
-
-Example uses of Destiny:
-
-Natural 20, or negate a critical hit: 1 Destiny Point
-
-Use an Unleashed ability (FU p35 & 37): 1 Destiny Point, and move 1 persistent step down the Condition Track (this consequence is not suffered by anyone who possesses the Unleashed Feat)
-
-Unique effects: 1 or more Destiny Points, variable consequences.
-
-***
-
-# Rules Changes
-## Multi-classing BAB
-
-When multiclassing, if going from one class to another that uses the 3/4th (.75) BAB scale, you do not have to start over. BAB for such levels is treated as total character levels with 3/4th BAB. 
-
-
-## Athletics
-
-Climb, Swim and Jump now fall under the Athletics (Str) skill. Athletics is a class skill for: Jedi, Soldiers, and Scouts
-
-
-## Armored Defense Mastery
-
-Armored Defense and Improved Armored Defense Soldier talents are now under one talent of Armored Defense Mastery and is accessible to Soldiers as normal. The Imperial Knight Talent Armor Mastery is now null.
-
-
-## Battle Meditation
-
-Battle Meditation and Improved Meditation Jedi talents are combined under the name Battle Meditation.
-
-Block and Deflect Jedi talents are now combined into one talent called Defend. Take cumulative for each block and deflect action. Talents such as Riposte and Redirect Shot are still taken individually.
-
-
-## Riposte
-
-(KotOR p25)
-
-As a reaction once per round instead of once per encounter.
-
-Improved Riposte and Improved Redirect Jedi talents (KotOR p39) - Once per encounter not once per turn
-
-Improved Skill Focus feat - Prerequisite level 6, Skill Focus in desired skill. Cannot be taken as a bonus feat. Can be taken multiple times, choosing the skill to be improved in. To symbolize continuing studies in an area of expertise, Improved Skill Focus replaces the bonus from Skill Focus granting either +5 skill bonus or 2 + 1/2 level skill bonus, whichever is higher.
-
-
-## Followers 
-
-(CW p33) - Rules do not exist
-
-
-## Backgrounds and Destiny
-
-Backgrounds and Destiny will be used in combination. While no Destiny template will be chosen, the character will receive 1 Destiny Point for every odd level. Meaning a level 6 character will have 3 Destiny Points. In addition, the player will choose a Background from the Rebellion Era Source book (p16) with the following changes:
-
-Add all skills from the Background to your Class Skill list
-
-**Event** background's bonus is the same as written.
-
-**Occupation** background's competency bonus may be stacked with Skill Training (can be used with trained skills).
-
-**Origin** backgrounds will gain a Skill Training for one of the Background Skills for free (mark on sheet as a Skill Training with a footnote indicating Background Skill
-
-Receive all additional benefits from background as described
+* **Negate a Critical Hit or Turn a Roll into a Natural 20:** 1 Destiny Point
+* **Use a Force Unleashed Power** (Force Unleashed Campaign Guide, p. 35-37): 1 Destiny Point, and you must move one persistent step down the Condition Track (this consequence is waived if you have the **Unleashed** feat).
+* **Unique Narrative Effects:** 1 or more Destiny Points, with consequences negotiated with the GM.
