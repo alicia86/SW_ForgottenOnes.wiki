@@ -41,18 +41,81 @@ Please follow these steps to get your personal character sheet set up:
 
 1.  **Open the Template:** Click the link below to access the master character sheet template.
     * [Star Wars Saga Edition Character Sheet (with RPG Sage integration)](https://docs.google.com/spreadsheets/d/12ZZCw1hC2Xun_yhsAqEuBj60kf7mo5W6hTGdKhfae_k/edit?usp=sharing)
-2.  **Make Your Own Copy:** In Google Sheets, go to `File > Make a copy`. Please name your new file something clear, like `[Your Character Name] (Player Name) - Forgotten Ones`.
-3.  **Share with the GM:** Share your new, personal sheet with the GM (ask for my email when ready) and grant **Editor** rights so you can be assisted with any updates if needed.
+2.  **Make Your Own Copy:** In Google Sheets, go to `File > Make a copy`. Please name your new file something clear, like `[Your Character Name] ([Player Name]) - Forgotten Ones`.
+3.  **Share with the GM:** Share your new, personal sheet with me (I will provide you my email) and grant me **Editor** rights so I can assist with any updates if needed.
 
-### Filling Out Your Sheet
+---
 
-Your primary workspace will be the **`Stat Calculation`** tab. This is where you will input all your character's core data: ability scores, HP, BAB, Defenses, skills, etc.
+### House Rule Modification: Athletics Skill
 
-The main **`Character Sheet`** tab is designed as a summary page and will automatically pull most of the information from the `Stat Calculation` tab. You should not need to edit the `Character Sheet` tab directly other than to fill in your character's Name, Class, Background, Species, put in a portrait and any other fields in light yellow. Languages, Combat Notes, Force Powers, equipment, Feats and Talents can also be filled in once your character stats have been approved.
+In this campaign, we are consolidating the **Climb**, **Jump**, and **Swim** skills into a single skill: **Athletics (Strength)**. To reflect this on your character sheet, you will need to make the following manual adjustments:
 
-### Tracking Your Progression
+**1. On the `Stat Calculation` Tab:**
+* Locate the "Climb" skill in the skills list (row 30).
+* Rename the cell `Climb` to **`Athletics`**.
+* Find the "Jump" and "Swim" rows (35 and 50). Select the cells and use the strikethrough formatting option to cross them out.
+***Don't delete the rows as this will impact the formatting of the Sheet.***
 
-At the bottom of the **`Stat Calculation`** tab, you will find a **Level Breakdown** section. Please use this area to list out the specific choices you make each time you level up (e.g., new feats, talents, Force powers and any other abilities earned via leveling and not tracked else where). This creates a clear and invaluable record of your character's development.
+**2. On the `Character Sheet` Tab:**
+* Repeat the process on this sheet for **Climb** (H24), **Jump** (H29), and **Swim** (H44). 
+***Don't delete the rows as this will impact the formatting of the Sheet.***
+
+
+<details>
+<summary><b>Optional Tweak for Advanced Users</b></summary>
+
+For those comfortable modifying the sheet further, you can also clean up the `SageImport` tab to reflect this change. This is not required but helps keep the sheet tidy.
+
+* Navigate to the `SageImport` tab.
+* In row 1, find the header for **Climb** and rename it to **Athletics**.
+* You can then select and delete the columns for **Jump** and **Swim** entirely.
+
+</details>
+
+---
+
+### Filling Out Your Sheet: A Step-by-Step Guide
+
+This character sheet automates many of your stats. For the formulas to work correctly, please follow this general workflow on the **`Stat Calculation`** tab.
+
+**Step 1: Set Your Ability Scores**
+* Navigate to the **`Stat Calculation`** tab.
+* In the **Abilities** section at the top, enter your base scores determined by the 32-point buy.
+* In the row below, enter any modifiers from your chosen species. The sheet will automatically calculate your final scores and modifiers.
+
+**Step 2: Enter Your Starting Level Information**
+* Find the main **Level** section, which is located to the right of the **Defenses**, **Attacks**, and **Armor** sections.
+* In the row for **Lvl 1**, enter your chosen starting Class, your maximum starting Hit Points (HP), and your Base Attack Bonus (BAB) for that class level (e.g., +1 for Jedi/Soldier, +0 for Noble/Scoundrel/Scout).
+* The sheet uses this information to calculate the **total number of trained skills** you are allotted at creation.
+
+**Step 3: Select Your Skills**
+* Now, find the main **Skills** list.
+* If your character receives any bonus trained skills (for example, from being a Human), find the `Number of bonus skills` field at the bottom of the **Skills** list and add this to your total allotment.
+* Select your skills by **checking the box** in the "Trained" column until you have reached your skill limit.
+    * **Please Note:** At 1st level, you may only select skills that are on your starting class's skill list. To train a skill not on your class list (a cross-class skill), you must take the **Skill Training** feat. You can also gain additional trained skills by increasing your Intelligence modifier at later levels.
+
+**Step 4: Log Your Level 1 Choices**
+* Finally, scroll to the **Level Breakdown** section at the bottom of the tab. This section is a blank, free-form area for you to use as a detailed logbook.
+* Record the specific **Feats**, **Talents**, and other Special abilities (like Force Powers) you chose for your 1st level.
+* You can organize this section however you wish. For example, you could log your entries by character level  or by class level 
+
+_Character Level Example:_
+
+![character level](https://github.com/user-attachments/assets/e7089ccc-fc07-4513-8801-6ef8284f4b75)
+
+_Class Level Example_
+
+![class level](https://github.com/user-attachments/assets/e8333d37-9224-4172-b8b2-03e684ebac4b)
+
+
+**Continuing Progression**
+As you advance your character, simply repeat the process: add a new line in the main **Level** section for your new level's Class, HP, and BAB, and then add a corresponding entry in your **Level Breakdown** log to detail the new abilities you've chosen.
+
+**Step 5: Finalize Your Character Sheet Tab**
+* Once the **`Stat Calculation`** tab is complete, navigate to the main **`Character Sheet`** tab. This sheet is designed to be your primary, at-a-glance reference during gameplay.
+* **Profile Information:** Fill out the character profile information at the top of the sheet (Name, Species, Destiny, etc.).
+* **Manual Entry:** While most stats are auto-filled, please fill in any light yellow fields that remain empty.
+* **Reference Sections:** To create a "one-stop shop" for use during play, manually enter the details for your **Weapons, Combat Notes, Talents, Feats, Special Qualities,** and **Special Actions** into their designated boxes.
 
 ### Equipment Tracking
 
@@ -68,6 +131,49 @@ To be granted editing access, please DM me the email address associated with you
 
 If you would like to see how a completed sheet looks for reference, you can view an example here:
 * [Example Character Sheet](https://docs.google.com/spreadsheets/d/1TLkhflw0RrX1w1aoOT48vVEjL7QigvjXkpa73ICUxcc/edit?usp=sharing)
+
+### Importing Your Character into Discord (RPG Sage)
+
+To use RPG Sage's dialog features—which allow you to post in-character with your name and avatar—you first need to import your character sheet into the bot. Please follow these steps carefully once your character sheet is complete.
+
+#### **Prerequisites**
+Before you begin, make sure you have done the following:
+1.  Your **`Stat Calculation`** tab should be completely filled out with your character's final stats, abilities, and details.
+2.  On the **`Stat Calculation`** tab, find the **RPG Sage Settings** section at the top and fill it in. Your `PC Name` and `Player ID` (your Discord username) are required.
+
+![image](https://github.com/user-attachments/assets/628a06ad-4a19-403f-93ab-5a166a7e9ebf)
+
+
+---
+#### **Step 1: Generate Your Character's TSV Link**
+
+This process will publish a special, read-only version of your import data to a private web link that only the bot can use.
+
+1.  Navigate to the **`SageImport`** tab on your character sheet and briefly verify that the information listed there appears correct. This tab automatically pulls data from the rest of your sheet.
+2.  In the Google Sheets top menu, go to **`File > Share > Publish to web`**.
+
+![image](https://github.com/user-attachments/assets/0e2e48f1-aea8-49b9-b3a3-0c080b05271d)
+
+3.  A new window will pop up. Configure the following settings:
+    * In the first dropdown menu under "Link", instead of "Entire Document", select the **`SageImport`** tab.
+    * In the second dropdown menu, instead of "Web page", select **`Tab-separated values (.tsv)`**.
+
+![image](https://github.com/user-attachments/assets/2342e894-17c2-4c1b-b2a7-937c10adac34)
+
+4.  Click the green **Publish** button. A confirmation box will ask if you are sure; click **OK**.
+
+![image](https://github.com/user-attachments/assets/6ee5d9be-ef09-4014-8159-2cae48efc971)
+
+5.  Another box will appear with the generated link. Copy this entire URL.
+
+#### **Step 2: Import Your Character into Discord**
+
+1.  Navigate to the appropriate channel in our Discord server (e.g., `#bot-commands`).
+2.  Type the following command, pasting the URL you copied in the previous step:
+    ```
+    !pc import tsv="[paste your TSV link here]"
+    ```
+3.  RPG Sage will process the file and should give you a success message. Your character is now imported! You can test it by posting a message in the `#FO_OOC > Sage Playground` thread, starting your post with `pc::`.
 
 ## Resources
 * [PDF Books](https://1drv.ms/f/c/8879e7d5d645bfea/Euq_RdbV53kggIg6DQAAAAABSar1TiejN2i0MF6Xq8sAZA?e=VG0mDH)
