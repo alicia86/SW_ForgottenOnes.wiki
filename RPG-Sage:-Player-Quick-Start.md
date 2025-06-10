@@ -89,6 +89,8 @@ To see a full list of all macros currently available on the server, you can use 
 > sage! macro list
 > ```
 
+[Here is the list](https://docs.google.com/spreadsheets/d/e/2PACX-1vQnEg5o0rLw1_O6zXA4QNUeQvt4A0uvVXPMtEhwAX4h9pUbbHAXXEHkYKkmeVstit7Z15An1RYQGbRX/pubhtml?gid=1566290861&single=true) of Macros that have been set up under the `Server` list under categories `SWSE-Skill` and `SWSE-Attack`
+
 ---
 ### How to Use Macros
 
