@@ -6,14 +6,14 @@ For a full list of all commands, features, and advanced usage, the **[Official R
 
 ---
 
-### Posting In-Character (Dialog)
+## Posting In-Character (Dialog)
 
 To post a message as your character, simply start your message with `pc::`. The bot will then delete your original message and repost it under your character's name and avatar.
 > ```
 > pc:: Varda sips her tea and looks at the newcomer. "Well now, what have we here?"
 > ```
 
-#### Editing & Deleting Posts
+### Editing & Deleting Posts
 * **To Edit:** ***Reply*** directly to the message you want to change and start your new message with `edit::`.
     > ```
     > edit::Varda sips her tea and looks at the newcomer suspiciously.
@@ -32,7 +32,7 @@ To post a message as your character, simply start your message with `pc::`. The 
 
 * **To Delete:** React to the message you want to remove with the ❌ emoji. Players can only delete their messages, while a GM can delete any message.
 
-#### Auto Dialog
+### Auto Dialog
 If you are posting in-character for an extended period, you can have the bot automatically proxy your messages without the `pc::` prefix.
 * **Turn On Auto Dialog:** (You can also specify a channel)
 > ```
@@ -47,7 +47,7 @@ If you are posting in-character for an extended period, you can have the bot aut
 
 ---
 
-### Rolling Dice
+## Rolling Dice
 
 To make a dice roll, type the standard dice notation inside square brackets `[ ]`.
 Find the full list of dice commands detailed [here](https://github.com/rpg-sage-creative/rpg-sage/wiki/Dice).
@@ -58,13 +58,13 @@ Find the full list of dice commands detailed [here](https://github.com/rpg-sage-
 > [3d6]
 > ```
 
-#### Rolls w/ Modifiers
+### Rolls w/ Modifiers
 > ```
 > [1d20+7]
 > [2d8+3]
 > ```
 
-#### Rolls w/ Descriptions
+### Rolls w/ Descriptions
 You can add text after the roll formula to describe the purpose of the roll.
 > ```
 > [1d20+9 to hit with blaster]
@@ -72,11 +72,62 @@ You can add text after the roll formula to describe the purpose of the roll.
 > ```
 
 
-#### Secret Rolls
+### Secret Rolls
 > **Note:** Including the word "secret" in your roll description will flag it for RPG Sage. Depending on the channel rules, this may be sent as a private roll to the GM's channel instead of being shown to everyone.
 > ```
 > [1d20+5 secret stealth check]
 > ```
+
+## Using Macros for Quick Rolls
+
+To speed up gameplay, especially in combat, we have a number of pre-built macros available on the server. A macro is simply a shortcut that tells the bot to roll a complex series of dice with a single, simple command. See the [RPG Sage Wiki](https://github.com/rpg-sage-creative/rpg-sage/wiki/Dice-Macro) for a full explanation on creating and using Macros
+
+### Listing All Macros
+
+To see a full list of all macros currently available on the server, you can use the following command in the bot channel:
+> ```
+> sage! macro list
+> ```
+
+---
+### How to Use Macros
+
+Macros are invoked using the same square bracket `[ ]` notation as regular dice rolls. Some macros are simple, while others can take "arguments" to modify the roll.
+
+#### Skill Check Macros
+
+There is a macro for every skill in the game. To use one, simply type the skill's name in brackets. You can also add an optional bonus for any circumstantial modifiers.
+
+> **Examples:**
+> ```
+> [Perception]
+> [Stealth bonus=5]
+> [UseTheForce bonus=2]
+> ```
+
+The macro will automatically find your character's skill bonus from your imported sheet and add it to the d20 roll, along with any bonus you provide.
+
+### Combat Macros
+
+For combat, there are two primary macros: `ratk` for ranged attacks and `matk` for melee attacks. These are more complex and can include several arguments to define the attack.
+
+**Usage:**
+> ```
+> [ratk "[target_alias]" atk="[bonus]" wpn="[damage_dice]" dmg="[bonus]"]
+> [matk "[target_alias]" atk="[bonus]" wpn="[damage_dice]" dmg="[bonus]"]
+> ```
+
+* **`[target_alias]`**: The name of the creature you are attacking. Must be in quotes.
+* **`atk`** (optional): Any situational bonus or penalty to your attack roll.
+* **`wpn`** (optional): The damage dice of your weapon. Defaults to `3d6` for ranged and `1d4` for melee if not specified.
+* **`dmg`** (optional): Any additional flat damage bonus (e.g., from a feat or special ability).
+
+> **Example of a Ranged Attack:**
+> *Vosk fires his heavy blaster pistol at a guard, aiming carefully.*
+> ```
+> [ratk "npc1" atk=2 wpn=3d8]
+> ```
+> This command will roll a d20, add Vosk's `rangeatk` bonus from his sheet, add the +2 situational bonus, and compare it to the target's Reflex Defense. It will then roll 3d8 plus Vosk's `rangedmg` bonus for damage.
 
 ---
 
