@@ -131,16 +131,16 @@ For combat, there are two primary macros: `ratk` for ranged attacks and `matk` f
 
 ---
 
-### Managing Your Character
+## Managing Your Character
 
-#### Viewing Your Details
+### Viewing Your Details
 To see a summary of the character sheet you imported into the bot, including your stats, color, and Auto Dialog channels, use the following command:
 > ```
 > sage!pc details
 > sage!pc status
 > ```
 
-#### Updating Your Character
+### Updating Your Character
 You can update parts of your character profile, like your display alias or color, directly in Discord without needing to re-import your sheet. Character Options are detailed [here](https://github.com/rpg-sage-creative/rpg-sage/wiki/Character-Options).
 > ```
 > sage!pc update alias="Scoundrel"
