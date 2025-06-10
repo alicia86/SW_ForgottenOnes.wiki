@@ -168,12 +168,12 @@ This process will publish a special, read-only version of your import data to a 
 
 #### **Step 2: Import Your Character into Discord**
 
-1.  Navigate to the appropriate channel in our Discord server (e.g., `#bot-commands`).
+1.  Navigate to the appropriate channel in our Discord server ([`#FO_OOC > Sage Playground`](https://discord.com/channels/661388927734775859/1380890355171594292)).
 2.  Type the following command, pasting the URL you copied in the previous step:
     ```
     !pc import tsv="[paste your TSV link here]"
     ```
-3.  RPG Sage will process the file and should give you a success message. Your character is now imported! You can test it by posting a message in the `#FO_OOC > Sage Playground` thread, starting your post with `pc::`.
+3.  RPG Sage will process the file and should give you a success message. Your character is now imported! You can test it by posting a message in the [`#FO_OOC > Sage Playground`](https://discord.com/channels/661388927734775859/1380890355171594292) thread, starting your post with `pc::`.
 
 ## Resources
 * [PDF Books](https://1drv.ms/f/c/8879e7d5d645bfea/Euq_RdbV53kggIg6DQAAAAABSar1TiejN2i0MF6Xq8sAZA?e=VG0mDH)
