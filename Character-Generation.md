@@ -46,9 +46,9 @@ Please follow these steps to get your personal character sheet set up:
 
 ### Filling Out Your Sheet
 
-Your primary workspace will be the **`Stat Calculation`** tab. This is where you will input all your character's core data: ability scores, class levels, skills, feats, equipment, etc.
+Your primary workspace will be the **`Stat Calculation`** tab. This is where you will input all your character's core data: ability scores, HP, BAB, Defenses, skills, etc.
 
-The main **`Character Sheet`** tab is designed as a summary page and will automatically pull most of the information from the `Stat Calculation` tab. You should not need to edit the `Character Sheet` tab directly other than to fill in your character's Name, Class, Background, Species, put in a portrait and any other fields in light yellow. Languages, Combat Notes, Force Powers, Feats and Talents can also be filled in once your character stats have been approved.
+The main **`Character Sheet`** tab is designed as a summary page and will automatically pull most of the information from the `Stat Calculation` tab. You should not need to edit the `Character Sheet` tab directly other than to fill in your character's Name, Class, Background, Species, put in a portrait and any other fields in light yellow. Languages, Combat Notes, Force Powers, equipment, Feats and Talents can also be filled in once your character stats have been approved.
 
 ### Tracking Your Progression
 
