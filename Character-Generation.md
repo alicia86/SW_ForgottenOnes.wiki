@@ -135,6 +135,7 @@ If you would like to see how a completed sheet looks for reference, you can view
 ### Importing Your Character into Discord (RPG Sage)
 
 To use RPG Sage's dialog features—which allow you to post in-character with your name and avatar—you first need to import your character sheet into the bot. Please follow these steps carefully once your character sheet is complete.
+
 **IMPORTANT NOTE:** *Please wait for the GM to verify your sheet before performing your first import.*
 
 #### **Prerequisites**
