@@ -135,6 +135,7 @@ If you would like to see how a completed sheet looks for reference, you can view
 ### Importing Your Character into Discord (RPG Sage)
 
 To use RPG Sage's dialog features—which allow you to post in-character with your name and avatar—you first need to import your character sheet into the bot. Please follow these steps carefully once your character sheet is complete.
+**IMPORTANT NOTE:** *Please wait for the GM to verify your sheet before performing your first import.*
 
 #### **Prerequisites**
 Before you begin, make sure you have done the following:
@@ -148,7 +149,6 @@ Before you begin, make sure you have done the following:
 #### **Step 1: Generate Your Character's TSV Link**
 
 This process will publish a special, read-only version of your import data to a private web link that only the bot can use.
-**NOTE:** Please wait for the GM to verify your sheet before performing your first import.
 
 1.  Navigate to the **`SageImport`** tab on your character sheet and briefly verify that the information listed there appears correct. This tab automatically pulls data from the rest of your sheet.
 2.  In the Google Sheets top menu, go to **`File > Share > Publish to web`**.
