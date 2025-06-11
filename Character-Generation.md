@@ -148,6 +148,7 @@ Before you begin, make sure you have done the following:
 #### **Step 1: Generate Your Character's TSV Link**
 
 This process will publish a special, read-only version of your import data to a private web link that only the bot can use.
+**NOTE:** Please wait for the GM to verify your sheet before performing your first import.
 
 1.  Navigate to the **`SageImport`** tab on your character sheet and briefly verify that the information listed there appears correct. This tab automatically pulls data from the rest of your sheet.
 2.  In the Google Sheets top menu, go to **`File > Share > Publish to web`**.
