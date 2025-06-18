@@ -71,6 +71,5 @@ Destiny Points may be spent as described in the Core Rulebook, and they can also
 
 To use an Unleashed ability, the player states their proposed action and the number of Destiny Points they are willing to stake. The player can also suggest a serious consequence to lower the required Destiny Point cost. The GM will then either accept the offer or provide a counteroffer.
 
-* **Negate a Critical Hit or Turn a Roll into a Natural 20:** 1 Destiny Point
 * **Use a Force Unleashed Power** (Force Unleashed Campaign Guide, p. 35-37): 1 Destiny Point, and you must move one persistent step down the Condition Track (this consequence is waived if you have the **Unleashed** feat).
 * **Unique Narrative Effects:** 1 or more Destiny Points, with consequences negotiated with the GM.
