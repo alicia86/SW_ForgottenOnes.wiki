@@ -38,7 +38,7 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
     *   [[FAQ & Technical Guidelines]]
     *   [[House Rules & Rulings]]
     *   [[Character Generation]]
-    *   [[Session Summaries (Link to Chapter Logs Repo)|Session Summaries (External Link)]]
+    *   [[The Archives]] - Session Logs
 
 ---
 
