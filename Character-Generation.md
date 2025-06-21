@@ -179,6 +179,6 @@ This process will publish a special, read-only version of your import data to a 
 
 ## Resources
 * [PDF Books](https://1drv.ms/f/c/8879e7d5d645bfea/Euq_RdbV53kggIg6DQAAAAABSar1TiejN2i0MF6Xq8sAZA?e=VG0mDH)
-* Saga Index (4.0) [Excel (.xls)](https://1drv.ms/x/c/8879e7d5d645bfea/Eeq_RdbV53kggIjaJwAAAAABMdGm8prgTyO2wHV6nASm9w?e=pPBT1e) | [Google sheets](https://docs.google.com/spreadsheets/d/1XCxcnhSBe_3wy4u--ss-2rMyJB557TzOHlNxM_Kjpo0/edit?usp=sharing)
-* Saga Character (4.0) [Excel (.xlsm)](https://1drv.ms/x/c/8879e7d5d645bfea/Eeq_RdbV53kggIjZJwAAAAAB2yspYBqEB-xAvNuyLI01TQ?e=pybxO8) | [Google sheets](https://docs.google.com/spreadsheets/d/1WWtCkd8Yz05A5T3OyyssFwvQKr3r34DXPfkMVcPydAs/edit?usp=sharing)
+* Saga Index (4.0) [Excel (.xls)](https://1drv.ms/x/c/8879e7d5d645bfea/Eeq_RdbV53kggIjaJwAAAAABMdGm8prgTyO2wHV6nASm9w?e=pPBT1e) | [Google sheets](https://docs.google.com/spreadsheets/d/1XCxcnhSBe_3wy4u--ss-2rMyJB557TzOHlNxM_Kjpo0/edit?usp=sharing) - This Excel-based file is an extensive index and reference document. It contains a massive, sortable database of game elements, including melee and ranged weapons, armor, equipment, vehicles, starships, NPCs, droids, and beasts
+* Saga Character (4.0) [Excel (.xlsm)](https://1drv.ms/x/c/8879e7d5d645bfea/Eeq_RdbV53kggIjZJwAAAAAB2yspYBqEB-xAvNuyLI01TQ?e=pybxO8) | [Google sheets](https://docs.google.com/spreadsheets/d/1WWtCkd8Yz05A5T3OyyssFwvQKr3r34DXPfkMVcPydAs/edit?usp=sharing) - This Excel-based file is a comprehensive character creation tool. It includes tabs for species, feats, talents, skills, Force powers, and more.
 * [Errata](https://1drv.ms/b/c/8879e7d5d645bfea/EaM4ESaRz-xMm6wtOWGc0OABJhgI3hSQgq_tnZUp4vjTRw?e=EH5901)
