@@ -5,8 +5,8 @@
 **Era of Origin:** ~600 BBY
 
 **Character Links:**
-* [Character Background](https://docs.google.com/document/d/1Votu7HU9nNvEfBNAOs89l-388USxtNUTdJdqZzYE5ZE/edit?usp=drivesdk)
-* [Character Sheet](https://docs.google.com/spreadsheets/d/1XyJ0Z_1j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z/edit?usp=drivesdk)
+* [Character Background](https://docs.google.com/document/u/0/d/1Votu7HU9nNvEfBNAOs89l-388USxtNUTdJdqZzYE5ZE)
+* [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1QjDN0fsQ5h_L4FUFNGLZENDp04YQGFOcu38grU3v47M)
 
 ---
 ## **Brief Synopsis**

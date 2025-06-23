@@ -5,8 +5,8 @@
 **Era of Origin:** High Republic Era
 
 **Character Links:**
-* [Character Background](https://docs.google.com/document/d/1Votu7HU9nNvEfBNAOs89l-388USxtNUTdJdqZzYE5ZE/edit?usp=drivesdk)
-* [Character Sheet](https://docs.google.com/spreadsheets/d/1XyJ0Z_1j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z/edit?usp=drivesdk)
+* [Character Background](https://docs.google.com/document/u/0/d/1WXt_Py8DQoqbeyeS6W9F-eU8xVg6bw21otVPQoGmP38)
+* [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1gxuqaX_FkMgmEgB1d4j5JwB61tQFyIW43r28Xu5K8h8)
 
 ---
 ## **Brief Synopsis**

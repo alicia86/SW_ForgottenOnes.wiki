@@ -5,8 +5,8 @@
 **Era of Origin:** ~230 BBY (High Republic)
 
 **Character Links:**
-* [Character Background](https'://docs.google.com/document/d/1Votu7HU9nNvEfBNAOs89l-388USxtNUTdJdqZzYE5ZE/edit?usp=drivesdk')
-* [Character Sheet](https://docs.google.com/spreadsheets/d/1XyJ0Z_1j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z/edit?usp=drivesdk)
+* [Character Background](https://docs.google.com/document/u/0/d/19kYtCFbbLpV3Au8sxpOYBqS8fawqsE1r)
+* [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1Tp269VPbI6paW5KzXbeXNq22zc-JJNGBkC4CNpl_vQU)
 
 ---
 ## **Brief Synopsis**

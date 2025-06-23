@@ -5,8 +5,8 @@
 **Era of Origin:** ~19 BBY (Rise of the Empire)
 
 **Character Links:**
-* [Character Background](https://docs.google.com/document/d/1Votu7HU9nNvEfBNAOs89l-388USxtNUTdJdqZzYE5ZE/edit?usp=drivesdk)
-* [Character Sheet](https://docs.google.com/spreadsheets/d/1XyJ0Z_1j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z_1Y2j_Z/edit?usp=drivesdk)
+* [Character Background](https://docs.google.com/document/u/0/d/1-9h2G5uw10msxkVYrtKhMSLcYM8AHFv4uH5-xLvNdGs/)
+* [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1YYrztbdsJ4nCeRU-j6AGuksbxXqebYcTaLgU2fpjCSs/edit)
 
 ---
 ## **Brief Synopsis**
