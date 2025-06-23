@@ -19,8 +19,8 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
     *   [[FAQ & Technical Guidelines]]
     *   [[House Rules & Rulings]]
     *   [[Character Generation]]
-*   **[[Characters|Characters]]**
-    *   Player Characters (The Forgotten Ones)|Player Characters - *Details on our protagonists (to be updated by players with GM approval as their memories return).*
+*   **Characters**
+    *   [[Player Characters (The Forgotten Ones)|Characters ‐ PCs]]
     *   Non-Player Characters (NPCs)|Non-Player Characters - *Profiles of significant allies, adversaries, and neutral parties encountered.*
         *   [[Notable Allies]]
         *   [[Notable Adversaries]]
