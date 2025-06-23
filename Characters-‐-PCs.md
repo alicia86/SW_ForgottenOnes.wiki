@@ -1,18 +1,6 @@
 # **The Forgotten Ones**
 
-Welcome to the official wiki for **The Forgotten Ones**, a Star Wars Saga Edition campaign. This repository will serve as our central hub for character information, lore, house rules, and campaign updates.
-
----
-## **Concept**
-A group of disparate individuals from across time are ripped from their own eras and preserved in cryo-stasis. Awakened years after they were taken, they find themselves adrift in the era of the Galactic Empire—a galaxy that is both strangely familiar and terrifyingly new.
-
-Haunted by the events that led to their preservation and hunted by forces they do not yet understand, these "Sleepers" must work together to uncover the truth behind their predicament. They must unravel the mystery and decide their own fate in a future they were never meant to see.
-
----
-## **Player Characters**
-
 The following are the "Sleepers" who have been awakened aboard the ancient starship, the *Venture*.
-
 
 * ### **[Dryzan Kar'dola](./Characters/PCs/Dryzan-Kar'dola.md)**
   *A cynical but charming smuggler from the High Republic. He is a man completely out of his time, whose contacts are long dead and whose knowledge of the galaxy is hopelessly out of date.*
