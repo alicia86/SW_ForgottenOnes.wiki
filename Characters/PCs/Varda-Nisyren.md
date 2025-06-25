@@ -1,12 +1,13 @@
 <img src="https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/PCs/Varda.png?raw=true" alt="Varda Nisyren" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 # **Varda Nisyren**
-**Player:** de4th_0
+**Player:** de4th_0 <br />
 **Era of Origin:** ~600 BBY
 
 **Character Links:**
 * [Character Background](https://docs.google.com/document/u/0/d/1Votu7HU9nNvEfBNAOs89l-388USxtNUTdJdqZzYE5ZE)
 * [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1QjDN0fsQ5h_L4FUFNGLZENDp04YQGFOcu38grU3v47M)
+<br clear="left"/>
 
 ---
 ## **Brief Synopsis**
@@ -55,4 +56,4 @@ This condition represents a permanent spiritual wound with the following effects
 
 **Dark Surge**: By embracing the chaos within, Varda can unleash a moment of incredible power at a great personal cost.
 * **Benefit**: Once per encounter, as a **Swift Action**, Varda can gain a **+5 Force Bonus** to the next Use the Force check she makes.
-* **Cost**: She immediately gains **1 Dark Side Point** and moves **-1 step** down the Condition Track. This step is a **Persistent Condition** and requires extended rest (8 hours) to remove.
+* **Cost**: She immediately gains **1 Dark Side Point** and moves **-1 step** down the Condition Track. This is a normal penalty and can be removed via the Recovery action.
