@@ -1,12 +1,13 @@
 <img src="https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/PCs/Wes.png?raw=true" alt="Wes Del-Fin" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 # **Wes Del-Fin**
-**Player:** Yogi_001
+**Player:** Yogi_001 <br/>
 **Era of Origin:** ~19 BBY (Rise of the Empire)
 
 **Character Links:**
 * [Character Background](https://docs.google.com/document/u/0/d/1-9h2G5uw10msxkVYrtKhMSLcYM8AHFv4uH5-xLvNdGs/)
 * [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1YYrztbdsJ4nCeRU-j6AGuksbxXqebYcTaLgU2fpjCSs/edit)
+<br clear="left"/>
 
 ---
 ## **Brief Synopsis**
@@ -27,7 +28,19 @@ He left the Altisians to protect them and his own clan, traveling to the Unknown
 
 ---
 ## **Signature Item**
-*This section is under development.*
+#### **Lore & Description**
+This suit of Beskar'gam is more than just armor; it is the last relic of a fallen house. Passed down through generations of Clan Del-Fin, it has been with Wes through the loss of his family, the fall of the Republic, and his lonely exile. The dark grey plates are scarred and pitted from countless battles, each mark a testament to a hard-won survival. Every morning, the ritual of donning the armor is a silent promise to honor the memory of the clan he could not save.
+
+Over the years, Wes has refitted and upgraded the suit out of grim necessity. What was once the armor of a clan warrior has been adapted into the all-purpose tool of a solitary operative who must be prepared for any environment. It is his home, his fortress, and the physical embodiment of the Mandalorian iron will that keeps him fighting.
+
+#### **Mechanical Properties & Upgrades**
+
+This is a suit of **Beskar'gam (Medium Armor)** with the following custom modifications:
+
+* **Vacuum Seals:** A modification made after a near-disastrous encounter in a compromised hangar bay, the armor is now fully sealed, providing up to 10 hours of life support in a vacuum or other hostile environments.
+* **Helmet Package:** To compensate for his lack of backup, Wes has upgraded the helmet's sensor suite. It grants a **+2 equipment bonus on Perception checks** and is equipped with a low-light vision mode and a hands-free encrypted internal commlink for secure, silent communication.
+* **Environmental Systems:** After missions on both volcanic and ice-bound worlds, Wes integrated improved environmental systems, making the suit immune to the effects of extreme cold and extreme heat.
+* **Secret Compartment:** A small, sensor-shielded compartment is built into the left gauntlet. It is a place to keep secrets safe, be it a valuable datachip or a lightsaber.
 
 ---
 ## **Stasis Wound: The Sundered Core**
