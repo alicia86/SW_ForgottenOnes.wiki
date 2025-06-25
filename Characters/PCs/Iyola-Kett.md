@@ -1,12 +1,13 @@
 <img src="https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/PCs/Iyola.png?raw=true" alt="Iyola Kett" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 # **Iyola Kett**
-**Player:** marcymarcymarcy
+**Player:** marcymarcymarcy <br />
 **Era of Origin:** ~230 BBY (High Republic)
 
 **Character Links:**
 * [Character Background](https://docs.google.com/document/u/0/d/19kYtCFbbLpV3Au8sxpOYBqS8fawqsE1r)
 * [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1Tp269VPbI6paW5KzXbeXNq22zc-JJNGBkC4CNpl_vQU)
+<br clear="left"/>
 
 ---
 ## **Brief Synopsis**
