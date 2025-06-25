@@ -1,12 +1,13 @@
 <img src="https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/PCs/dryzan.jpg?raw=true" alt="Dryzan Kar'dola" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 # **Dryzan Kar'dola**
-**Player:** iaimtomisbehave
+**Player:** iaimtomisbehave <br />
 **Era of Origin:** High Republic Era
 
 **Character Links:**
 * [Character Background](https://docs.google.com/document/u/0/d/1WXt_Py8DQoqbeyeS6W9F-eU8xVg6bw21otVPQoGmP38)
 * [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1gxuqaX_FkMgmEgB1d4j5JwB61tQFyIW43r28Xu5K8h8)
+<br clear="left"/>
 
 ---
 ## **Brief Synopsis**
