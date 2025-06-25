@@ -1,12 +1,13 @@
 <img src="https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/PCs/Vaeros.png?raw=true" alt="Vaeros Halcyon" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 # **Vaeros Halcyon (The Eleventh Brother)**
-**Player:** ABageler
+**Player:** ABageler <br />
 **Era of Origin:** ~15 BBY (Rise of the Empire)
 
 **Character Links:**
 * [Character Background](https://docs.google.com/document/u/0/d/1pwO43H6lCKMJzh0du_9BAxaYq2UogB-uf0-41n2LPiw)
 * [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/1Pnc5c3OZCtah_nwZWj7JiGmUc77SkxsGKZ2Y076cZiA)
+<br clear="left"/>
 
 ---
 ## **Brief Synopsis**
@@ -51,7 +52,7 @@ This condition represents the spiritual damage Vaeros suffered after being overw
 
 **Forceburn**: By recklessly channeling fractured energies, Vaeros can push a Force power beyond its normal limits.
 * **Benefit**: Once per encounter, when you activate a Force Power, you may apply **one** of the following effects to it:
-    * **Intensify Power:** Increase the power's saving throw DC by +2.
+    * **Intensify Power:** Increase the power's attack against the target by +5.
     * **Empower Power:** Increase the power's damage by one additional die.
-    * **Reach Power:** Double the power's range.
+    * **Reach Power:** Double the power's range or ignore Line of Sight requirements.
 * **Cost**: **Regardless of the power's success or failure**, you immediately move **-1 step** down the Condition Track. This is a **Persistent Condition** and requires extended rest (8 hours) to negate.
