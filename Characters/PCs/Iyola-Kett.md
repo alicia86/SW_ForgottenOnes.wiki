@@ -16,7 +16,7 @@
 * **Race:** Human
 * **Age:** 30ish
 * **Role/Class:** Scout / Explorer
-* **Appearance:** A tall female human with light brown hair.
+* **Appearance:** Iyola is a tall (5’10”) athletic female human with light brown hair and gray eyes. She tends to keep her hair out of her face in a casual bun or ponytail. She’s particularly fond of her turquoise-green synthleather jacket. It’s not only useful, she thinks she looks great in it.  She’s always in motion, chatty, and smiles often.
 
 ### **Concept**
 A scrappy, thrill-seeking scout, exploring and opening Wild Space for the Great Works of the High Republic, while also accomplishing a few things for herself along the way. She is an adrenaline addict and a charming dilettante, prone to ditching her responsibilities in favor of adventure.
