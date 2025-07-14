@@ -40,8 +40,8 @@ We will be utilizing a customized Google Sheets character sheet to manage all ch
 Please follow these steps to get your personal character sheet set up:
 
 1.  **Open the Template:** Click the link below to access the master character sheet template.
-    * [Star Wars Saga Edition Character Sheet (with RPG Sage integration)](https://docs.google.com/spreadsheets/d/12ZZCw1hC2Xun_yhsAqEuBj60kf7mo5W6hTGdKhfae_k/edit?usp=sharing)
-2.  **Make Your Own Copy:** In Google Sheets, go to `File > Make a copy`. Please name your new file something clear, like `[Your Character Name] ([Player Name]) - Forgotten Ones`.
+    * [Star Wars Saga Edition Character Sheet (with RPG Sage integration)](https://docs.google.com/spreadsheets/d/12ZZCw1hC2Xun_yhsAqEuBj60kf7mo5W6hTGdKhfae_k/template/preview)
+2.  **Make Your Own Copy:** Click 'Use Template'. Please name your new file something clear, like `[Your Character Name] ([Player Name]) - Forgotten Ones`.
 3.  **Share with the GM:** Share your new, personal sheet with me (I will provide you my email) and grant me **Editor** rights so I can assist with any updates if needed.
 
 ---
