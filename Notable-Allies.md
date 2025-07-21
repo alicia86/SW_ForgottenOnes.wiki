@@ -1,5 +1,3 @@
-# Notable Allies
-
 This section catalogs the individuals who have aided, or are currently allied with, the crew of the *Venture*.
 
 ### **The Escapees**
