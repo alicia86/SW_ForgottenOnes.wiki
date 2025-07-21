@@ -33,8 +33,7 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
 *   **History & Lore**
     *   [[The Archives]] - Session Logs
     *   [[The Glorious Purpose - Theories & Revelations|The Glorious Purpose]]
-    *   [[Timeline of Known Galactic Events (Campaign Relevant)]]
-    *   [[Lost Ages & Forgotten Histories (Relevant to PCs)]] - *Information pertaining to the PCs' original eras.*
+    *   [[Timeline of Known Galactic Events|Known Galactic Events]] (Campaign Relevant)
 *   **Technology & Artifacts**
     *   [[The Starship Venture (Eve AI)|The Venture & Eve AI]]
     *   [[Significant Artifacts & Devices]]
