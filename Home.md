@@ -28,8 +28,7 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
 *   **Factions & Organizations**
     *   [[Minor Factions & Groups]] - *Other notable groups encountered.*
 *   **Worlds & Locations**
-    *   [[Kinooine System (Venture's Awakening Point)|Kinooine System]]
-    *   [[Other Notable Systems & Planets]]
+    *   [[Notable Systems & Planets]]
 *   **History & Lore**
     *   [[The Archives]] - Session Logs
     *   [[The Glorious Purpose - Theories & Revelations|The Glorious Purpose]]
