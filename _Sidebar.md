@@ -1,5 +1,8 @@
 * [Home][home]
 * [[Campaign Information]]
+    * [[FAQ & Technical Guidelines]]
+    * [[House Rules & Rulings]]
+    * [[Character Generation]]
 * Characters
     * [[Player Characters|Characters ‐ PCs]]
     * [[Notable Allies]]
