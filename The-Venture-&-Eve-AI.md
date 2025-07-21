@@ -31,6 +31,6 @@ The starship known as the *Venture* is an enigma. First encountered by its curre
 *   **Voice & Demeanor:** Her vocalizations are typically synthesized, measured, and polite, though with a nuanced understanding of language and context that surpasses most droids.
 *   **Capabilities (Observed):**
     *   Manages all core ship functions: navigation, power distribution, life support, internal security, communications.
-    *   Possesses a vast database, though access to much of its contents appears heavily restricted by complex clearance protocols (e.g., "Protector Level Access," a term she uses but does not explain).
+    *   Possesses a vast database, though access to much of its contents appears heavily restricted by complex clearance protocols .
     *   Can interface with and control the cryogenic stasis systems, including initiating reanimation sequences.
     *   Shows an advanced capacity for learning and adapting to new crew members and situations.
