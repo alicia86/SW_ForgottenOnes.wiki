@@ -13,7 +13,7 @@ These individuals were discovered aboard the slaver ship *Aether* and were instr
 *   **Status:** Rescued; currently recovering aboard the *Venture*.
 <br clear="left"/>
 
-<img src="https://i.ibb.co/WN6sVS2h/Derek-Reede.png?cache=20250721" alt="Derek Reede" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/vCHDX2jF/Derek-Reede.png?cache=20250721" alt="Derek Reede" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Derek Reede**
 
