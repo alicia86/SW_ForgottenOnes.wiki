@@ -4,7 +4,7 @@ This section serves as a record of the various individuals and groups who have a
 
 A crew of slavers and thugs operating from the heavily modified freighter, the *Aether*. They were responsible for capturing the Protector agents Nadia and Derek, and for attempting to breach the *Venture*.
 
-<img src="https://i.ibb.co/0y0ypdqh/Kaelan-Rask.png?cache=20250721" alt="" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/0y0ypdqh/Kaelan-Rask.png?cache=20250721" alt="Kaelen Rask" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Captain Kaelen Rask**
 
@@ -13,7 +13,7 @@ A crew of slavers and thugs operating from the heavily modified freighter, the *
 *   **Status:** Escaped aboard the *Aether*.
 <br clear="left"/>
 
-<img src="https://i.ibb.co/prdVMF2C/Sylas-Vex.png?cache=20250721" alt="" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/prdVMF2C/Sylas-Vex.png?cache=20250721" alt="Sylas Vex" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Sylas Vex**
 
@@ -22,7 +22,7 @@ A crew of slavers and thugs operating from the heavily modified freighter, the *
 *   **Status:** Wounded; escaped deeper into the *Aether*.
 <br clear="left"/>
 
-<img src="https://i.ibb.co/fGkqHKgF/Grist.png?cache=20250721" alt="" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/fGkqHKgF/Grist.png?cache=20250721" alt="Grist" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Grist**
 
@@ -31,8 +31,9 @@ A crew of slavers and thugs operating from the heavily modified freighter, the *
 *   **Status:** Captured; currently unconscious and bound aboard the *Venture*.
 <br clear="left"/>
 
-<img src="https://i.ibb.co/spLdWJD5/Vekker.png?cache=20250721" alt="" style="width: 25%; margin-right: 10px;" width="25%" align="left">
-<img src="https://i.ibb.co/Ngr5M266/Jorr.png?cache=20250721" alt="" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/spLdWJD5/Vekker.png?cache=20250721" alt="Vekker" style="width: 10%; margin-right: 10px;" width="10%" align="left">
+<img src="https://i.ibb.co/Ngr5M266/Jorr.png?cache=20250721" alt="Jorr" style="width: 10%; margin-left: 10px;" width="10%" align="right">
+
 ### **Vekker & Jorr**
 
 *   **Role:** Thugs / Guards
