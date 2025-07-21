@@ -11,6 +11,6 @@
     * [[Time of Known Galactic Events|Known Galactic Events]]
 * Technology & Artifacts
     * [[The Starship Venture (Eve AI)|The Venture & Eve AI]]
-    * [[[Significant Artifacts & Devices]]
+    * [[Significant Artifacts & Devices]]
 
 [home]: https://github.com/alicia86/SW_ForgottenOnes/wiki
