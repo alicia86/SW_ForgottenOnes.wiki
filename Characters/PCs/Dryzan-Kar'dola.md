@@ -2,7 +2,7 @@
 
 # **Dryzan Kar'dola**
 **Player:** iaimtomisbehave <br />
-**Era of Origin:** High Republic Era
+**Era of Origin:** High Republic Era (~83 BBY)
 
 **Character Links:**
 * [Character Background](https://docs.google.com/document/u/0/d/1WXt_Py8DQoqbeyeS6W9F-eU8xVg6bw21otVPQoGmP38)
