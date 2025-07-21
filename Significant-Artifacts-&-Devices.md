@@ -1,5 +1,3 @@
-# Significant Artifacts & Devices
-
 This section details unique and noteworthy items, technologies, and artifacts encountered by the crew of the *Venture*.
 
 ### **Datacron ("The Treatise of the Vigil")**
