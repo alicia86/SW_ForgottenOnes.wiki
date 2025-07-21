@@ -31,8 +31,8 @@ A crew of slavers and thugs operating from the heavily modified freighter, the *
 *   **Status:** Captured; currently unconscious and bound aboard the *Venture*.
 <br clear="left"/>
 
-<img src="https://i.ibb.co/spLdWJD5/Vekker.png?cache=20250721" alt="Vekker" style="width: 10%; margin-right: 10px;" width="10%" align="left">
-<img src="https://i.ibb.co/Ngr5M266/Jorr.png?cache=20250721" alt="Jorr" style="width: 10%; margin-left: 10px;" width="10%" align="right">
+<img src="https://i.ibb.co/spLdWJD5/Vekker.png?cache=20250721" alt="Vekker" style="width: 20%; margin-right: 10px;" width="20%" align="left">
+<img src="https://i.ibb.co/Ngr5M266/Jorr.png?cache=20250721" alt="Jorr" style="width: 20%; margin-left: 10px;" width="20%" align="right">
 
 ### **Vekker & Jorr**
 
