@@ -1,22 +1,22 @@
 This section catalogs the individuals who have aided, or are currently allied with, the crew of the *Venture*.
 
-### **The Escapees**
+## **The Escapees**
 
 These individuals were discovered aboard the slaver ship *Aether* and were instrumental in the crew's escape.
 
-#### **Nadia Skirata**
+### **Nadia Skirata**
 
 *   **Role:** Fellow Captive
 *   **Description:** A young human woman who was being held prisoner and tortured aboard the *Aether*. She was the source of the powerful psychic distress call felt by the Force-sensitives. A member of the Mandalorian **Clan Skirata**, she was rescued from her cell by the crew. She is currently suffering from severe physical and psychological trauma from her ordeal.
 *   **Status:** Rescued; currently recovering aboard the *Venture*.
 
-#### **Derek Reede**
+### **Derek Reede**
 
 *   **Role:** Technician / Fellow Captive
 *   **Description:** A human technician who was also held prisoner by the slavers. He was being forced by the Twi'lek enforcer to breach the *Venture's* airlock. After being freed, he ran deeper into the *Aether* to unlock Nadia's cell, a desperate act that cost him his life when his shock collar was triggered.
 *   **Status:** Deceased. His body was recovered and brought aboard the *Venture*.
 
-#### **Misha Vorne**
+### **Misha Vorne**
 
 *   **Role:** Technician / Unwilling Accomplice
 *   **Description:** The ship's technician aboard the *Aether*. Misha claims she was hired under false pretenses and was trapped in the crew. She initiated a ship-wide lockdown that aided the crew's escape and provided critical information about the slavers and the time limit they faced. She appears to possess a high degree of technical skill, particularly with security systems.
