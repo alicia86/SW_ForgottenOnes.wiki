@@ -8,7 +8,7 @@
     * [[Notable Allies]]
     * [[Notable Adversaries]]
 * Factions & Organizations
-* Worlds & Locations
+* [[Worlds & Locations]]
 * History & Lore
     * [[The Archives]]
     * [[Time of Known Galactic Events|Known Galactic Events]]
