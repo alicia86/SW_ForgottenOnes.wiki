@@ -5,7 +5,8 @@ This gazetteer contains information on star systems, planets, moons, and other l
 ---
 ## B
 
-**[[Bespin]]**
+* ### **[[Bespin]]**
+
     *   **Region:** Outer Rim Territories
     *   **Sector:** Anoat Sector
     *   **Primary Settlement:** Cloud City
@@ -13,7 +14,7 @@ This gazetteer contains information on star systems, planets, moons, and other l
 
 ## K
 
-*   **Kinooine**
+*   ### **Kinooine**
     *   **Region:** Outer Rim Territories
     *   **Sector:** J-19 (Unaligned)
     *   **Notes:** An uninhabited system with a G-type main-sequence star. Chosen by Eve as a secure, remote location for the *Venture* to conduct its emergency solar recharge.
