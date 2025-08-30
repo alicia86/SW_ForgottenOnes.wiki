@@ -27,8 +27,7 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
         *   [[Neutral Parties & Persons of Interest]]
 *   **Factions & Organizations**
     *   [[Minor Factions & Groups]] - *Other notable groups encountered.*
-*   **Worlds & Locations**
-    *   [[Notable Systems & Planets]]
+*   **[[Worlds & Locations]]** - Notable Systems & Planets
 *   **History & Lore**
     *   [[The Archives]] - Session Logs
     *   [[The Glorious Purpose - Theories & Revelations|The Glorious Purpose]]
