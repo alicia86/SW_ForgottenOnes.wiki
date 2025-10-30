@@ -7,7 +7,7 @@
     * [[Player Characters|Characters ‐ PCs]]
     * [[Notable Allies]]
     * [[Notable Adversaries]]
-* Factions & Organizations
+* [[Factions & Organizations|Minor Factions & Groups]]
 * [[Worlds & Locations]]
 * History & Lore
     * [[The Archives]]
