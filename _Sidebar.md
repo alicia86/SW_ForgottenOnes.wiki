@@ -1,4 +1,5 @@
 * [Home][home]
+* [[RPG Sage‐ Player Quick Start]]
 * [[Campaign Information]]
     * [[FAQ & Technical Guidelines]]
     * [[House Rules & Rulings]]
