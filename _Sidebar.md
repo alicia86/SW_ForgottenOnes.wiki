@@ -1,5 +1,6 @@
 * [Home][home]
 * [[RPG Sage‐ Player Quick Start]]
+    *  [Dice/Macro List](https://docs.google.com/spreadsheets/d/e/2PACX-1vQnEg5o0rLw1_O6zXA4QNUeQvt4A0uvVXPMtEhwAX4h9pUbbHAXXEHkYKkmeVstit7Z15An1RYQGbRX/pubhtml?gid=1566290861&single=true)
 * [[Campaign Information]]
     * [[FAQ & Technical Guidelines]]
     * [[House Rules & Rulings]]
