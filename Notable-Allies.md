@@ -1,5 +1,16 @@
 This section catalogs the individuals who have aided, or are currently allied with, the crew of the *Venture*.
 
+## Sleepers
+
+* ### **[[Vaeros Halcyon]]**
+  *A former Imperial Inquisitor and Makashi duelist. Arrogant and brilliant, he seeks forbidden knowledge, believing the Jedi and Sith are both flawed in their understanding of the Force.*
+
+* ### **[[Varda Nisyren]]**
+  *A wise and ancient Nightsister from the era before the Great Sith Wars, Varda defected from her coven and now seeks a new, balanced path for her powerful Force abilities.*
+
+* ### **[[Dryzan Kar'dola]]**
+  *A cynical but charming smuggler from the High Republic. He is a man completely out of his time, whose contacts are long dead and whose knowledge of the galaxy is hopelessly out of date.*
+
 ## **The Escapees**
 
 These individuals were discovered aboard the slaver ship *Aether* and were instrumental in the crew's escape.
