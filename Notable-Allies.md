@@ -1,6 +1,6 @@
 This section catalogs the individuals who have aided, or are currently allied with, the crew of the *Venture*.
 
-## Sleepers
+## Forgotten Ones aka Sleepers
 
 * ### **[[Vaeros Halcyon]]**
   *A former Imperial Inquisitor and Makashi duelist. Arrogant and brilliant, he seeks forbidden knowledge, believing the Jedi and Sith are both flawed in their understanding of the Force.*
