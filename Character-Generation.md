@@ -50,10 +50,11 @@ Please follow these steps to get your personal character sheet set up:
 
 In this campaign, we are consolidating the **Climb**, **Jump**, and **Swim** skills into a single skill: **Athletics (Strength)**. To reflect this on your character sheet, you will need to make the following manual adjustments:
 
-1. Ensure the box on the Instructions tab is **checked** under the Settings Section enabling the Athletics house rule.
+1.  Ensure the box on the Instructions tab is **checked** under the Settings Section enabling the Athletics house rule.
 <img width="581" height="72" alt="image" src="https://github.com/user-attachments/assets/d0d70d49-eca3-473f-9e71-4bd791d1c6bc" />
-2. Wait for the sheet to update.
-3. Check the Stat Calculations and Character Sheet tabs to make sure Athletics has been added and Climb, Jump and Swim have been removed. 
+
+2.  Wait for the sheet to update.
+3.  Check the Stat Calculations and Character Sheet tabs to make sure Athletics has been added and Climb, Jump and Swim have been removed. 
 If the code did not run successfully, please **uncheck**, **wait**, and **check** the box again.
 
 ---
@@ -103,13 +104,9 @@ As you advance your character, simply repeat the process: add a new line in the 
 
 ### Equipment Tracking
 
-**Please Note:** Character equipment, gear, and credits will **not** be tracked on your individual Google Sheets character sheet.
+**Please Note:** Once you have complete your equipment list, it will be added to the master equipment document. This allows us to easily track shared party loot and view everyone's gear in one central location.
 
-Instead, all inventory will be managed collectively in a shared Master Equipment document. This allows us to easily track shared party loot and view everyone's gear in one central location.
-
-* **Master Document Link:** [Master Equipment & Inventory Sheet](https://docs.google.com/spreadsheets/d/1BFJhonooabILM-Fi5beo7RFAzvPpHxCSuvxwt_h_Gn4/edit?usp=sharing)
-
-To be granted editing access, please DM me the email address associated with your Google Account.
+* **Master Document Link:** [Master Equipment & Inventory Sheet](https://docs.google.com/spreadsheets/d/1BFJhonooabILM-Fi5beo7RFAzvPpHxCSuvxwt_h_Gn4/preview)
 
 ### Example
 
