@@ -50,27 +50,11 @@ Please follow these steps to get your personal character sheet set up:
 
 In this campaign, we are consolidating the **Climb**, **Jump**, and **Swim** skills into a single skill: **Athletics (Strength)**. To reflect this on your character sheet, you will need to make the following manual adjustments:
 
-**1. On the `Stat Calculation` Tab:**
-* Locate the "Climb" skill in the skills list (row 30).
-* Rename the cell `Climb` to **`Athletics`**.
-* Find the "Jump" and "Swim" rows (35 and 50). Select the cells and use the strikethrough formatting option to cross them out.
-***Don't delete the rows as this will impact the formatting of the Sheet.***
-
-**2. On the `Character Sheet` Tab:**
-* Repeat the process on this sheet for **Climb** (H24), **Jump** (H29), and **Swim** (H44). 
-***Don't delete the rows as this will impact the formatting of the Sheet.***
-
-
-<details>
-<summary><b>Optional Tweak for Advanced Users</b></summary>
-
-For those comfortable modifying the sheet further, you can also clean up the `SageImport` tab to reflect this change. This is not required but helps keep the sheet tidy.
-
-* Navigate to the `SageImport` tab.
-* In row 1, find the header for **Climb** and rename it to **Athletics**.
-* You can then select and delete the columns for **Jump** and **Swim** entirely.
-
-</details>
+1. Ensure the box on the Instructions tab is **checked** under the Settings Section enabling the Athletics house rule.
+<img width="581" height="72" alt="image" src="https://github.com/user-attachments/assets/d0d70d49-eca3-473f-9e71-4bd791d1c6bc" />
+2. Wait for the sheet to update.
+3. Check the Stat Calculations and Character Sheet tabs to make sure Athletics has been added and Climb, Jump and Swim have been removed. 
+If the code did not run successfully, please **uncheck**, **wait**, and **check** the box again.
 
 ---
 
