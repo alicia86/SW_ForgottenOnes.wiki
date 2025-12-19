@@ -111,7 +111,7 @@ As you advance your character, simply repeat the process: add a new line in the 
 ### Example
 
 If you would like to see how a completed sheet looks for reference, you can view an example here:
-* [Example Character Sheet](https://docs.google.com/spreadsheets/d/1TLkhflw0RrX1w1aoOT48vVEjL7QigvjXkpa73ICUxcc/edit?usp=sharing)
+* [Example Character Sheet](https://docs.google.com/spreadsheets/d/1OaXCFEnqP87Hrms8Cxy0AZvVdcACTgtu5266vE5WE8s/preview)
 
 ### Importing Your Character into Discord (RPG Sage)
 
@@ -121,11 +121,16 @@ To use RPG Sage's dialog features—which allow you to post in-character with yo
 
 #### **Prerequisites**
 Before you begin, make sure you have done the following:
-1.  Your **`Stat Calculation`** tab should be completely filled out with your character's final stats, abilities, and details.
-2.  On the **`Stat Calculation`** tab, find the **RPG Sage Settings** section at the top and fill it in. Your `PC Name` and `Player ID` (your Discord username) are required.
-
-![image](https://github.com/user-attachments/assets/628a06ad-4a19-403f-93ab-5a166a7e9ebf)
-
+1.  Your **`Stat Calculation`** and **Character Sheet** tabs should be completely filled out with your character's final stats, abilities, and details.
+2.  On the **`Instructions`** tab, find the **RPG Sage Settings** section and make sure the box is checked.
+**Settings**
+* `PC Name` will fill in from the **Character Sheet**. `Player ID` (your Discord username) is required and should start with the `@` or be your numerical ID.
+* `alias` is optional but recommended for ease of calling macros and stats. I recommend 3-5 characters that is unique for the game. Ask the GM for a recommendation.
+* `token` is the image used when you post. A square image works best.
+* `Avatar` images are only visible during embed style posts.
+* `Embed Post Color` changes the default border color for the embed posts
+* `TSV URL` is where you will drop the TSV link used for importing the sheet into RPG Sage once it's generated. When changes are made to the sheet, this link will be used to upload them.
+<img width="572" height="310" alt="image" src="https://github.com/user-attachments/assets/1619ab59-9507-4be8-9a63-79a09b649620" />
 
 ---
 #### **Step 1: Generate Your Character's TSV Link**
