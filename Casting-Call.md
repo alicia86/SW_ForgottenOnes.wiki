@@ -4,7 +4,7 @@
 The Galactic Empire's shadow looms large, its version of truth often the only one told. But whispers endure of the **Forgotten Ones** – individuals from bygone ages, held in stasis, their memories a priceless, dangerous treasure. You are one such soul, torn from your own time – be it the dawn of the Old Republic, the chaos of the Mandalorian Wars, the twilight of the Jedi, or the grim rise of the Empire itself.
 
 
-Awakening during the **Rebellion Era**, aboard a derelict starship, your own past is a fractured echo. Why were you preserved? Who are the shadowy figures that guarded your slumber? And what role are you destined to play in a galaxy struggling for its future?
+Awakening during the **Rebellion Era** your own past is a fractured echo. Why were you preserved? Who are the shadowy figures that guarded your slumber? And what role are you destined to play in a galaxy struggling for its future?
 
 
 **We are seeking dedicated players to portray these "Forgotten Ones" in a deeply narrative, cooperative storytelling game.**
