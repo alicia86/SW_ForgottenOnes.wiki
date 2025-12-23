@@ -11,7 +11,7 @@ Awakening during the **Rebellion Era** your own past is a fractured echo. Why we
 
 *   **Platform:** Discord
 *   **System:** Star Wars Saga Edition (rules will support the narrative, not dominate it).
- *   **Player Slots:** 3/4 open slots left. Applications will be accepted till Monday, 6/9 depending on interest.
+ *   **Player Slots:** 
 *   **Frequency:** Asynchronous. Expect to contribute to the story at least once per day.
 
 
