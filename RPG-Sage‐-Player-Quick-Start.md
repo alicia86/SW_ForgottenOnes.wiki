@@ -103,8 +103,8 @@ There is a macro for every skill in the game. To use one, simply type the skill'
 > **Examples:**
 > ```
 > [Perception]
-> [Stealth bonus=5]
-> [UseTheForce bonus=2]
+> [Stealth b=5]
+> [UseTheForce b=2]
 > ```
 
 The macro will automatically find your character's skill bonus from your imported sheet and add it to the d20 roll, along with any bonus you provide.
