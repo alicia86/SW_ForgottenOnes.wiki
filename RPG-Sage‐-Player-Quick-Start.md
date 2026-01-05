@@ -142,9 +142,20 @@ To see a summary of the character sheet you imported into the bot, including you
 > sage!pc status
 > ```
 
+Alternatively you may use your alias as a shortcut.
+> ```
+>sage!varda
+>```
+
 ### Updating Your Character
 You can update parts of your character profile, like your display alias or color, directly in Discord without needing to re-import your sheet. Character Options are detailed [here](https://github.com/rpg-sage-creative/rpg-sage/wiki/Character-Options).
 > ```
 > sage!pc update alias="Scoundrel"
 > sage!pc update color="#01AB99"
 > ```
+
+Alternatively you may use your alias as a shortcut.
+> ```
+>sage!varda color="#01AB99"
+>sage!varda hp+=20 ct++
+>```
