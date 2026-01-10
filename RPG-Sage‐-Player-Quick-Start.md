@@ -42,7 +42,7 @@ If you are posting in-character for an extended period, you can have the bot aut
 
 * **Turn Off Auto Dialog:** 
 > ```
-> sage! pc auto off`
+> sage! pc auto off
 > ```
 
 ---
