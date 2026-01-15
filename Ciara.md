@@ -30,15 +30,24 @@ Though she silently agreed never to repeat such a gross manipulation, Ciara priv
 
 
 ---
-## **Signature Item**
+## **Signature Item: The Empath's Torc (Final Version)**
+### **Lore & Description**
+An heirloom piece of jewelry, this elegantly crafted torc of polished electrum is traditionally worn on the wrist by Force-sensitive Zeltrons of Ciara's lineage. Its surface is smooth and cool to the touch, adorned only with a subtle, swirling pattern etched into the metal, mimicking the flow of emotional currents. For generations, it has been used not to quiet the emotional currents, but to focus them into a psychic lens. It is a dangerous tool that offers profound insight at the cost of exposing the wearer's mind to the raw, unfiltered chaos of the galaxy. For Ciara, it is a constant, tangible link to her heritage, a reminder that her greatest gift is also her greatest vulnerability.
+
+### **Mechanical Properties**
+This item is a piece of jewelry and cannot be wielded as a weapon. Its abilities are passive or activated to enhance Ciara's Force connection and empathic capabilities.
+
+*   **Emotional Focus:** By deliberately opening herself to the emotional chaos, Ciara can gain a moment of stunning insight. Once per encounter, as a **Swift Action**, Ciara can choose to channel the emotional torrent through the torc. She gains a **+5 equipment bonus on a single Sense Motive check** made before the end of her turn.
+    *   **Cost:** After the check is resolved, she is struck by psychic backlash from the unfiltered emotional torrent. This backlash makes an attack against her **Will Defense** with an attack bonus of **1d20 + Ciara's level + 2**. If the attack hits, she is overwhelmed and moves **-1 step down the Condition Track**. This is a **Persistent Condition** and requires extended rest (8 hours) to negate. If the attack misses, she successfully weathers the storm with no ill effect.
+*   **Heart's Compass:** By consciously attuning herself to the torc, Ciara can extend her empathic senses, seeking out significant emotional undercurrents. This often allows her to discern the presence of potent Light or Dark side influences, or areas of intense peace or turmoil. Once per day, as a **Standard Action**, Ciara can touch the torc and spend a moment in concentration. For the next **1 minute**, she gains a **+5 equipment bonus to Use the Force checks** made to sense others' emotions (e.g., *Sense Force*, *Sense Surroundings*). This provides a general sense of the dominant emotional valence (Light, Dark, peace, turmoil, specific strong emotions) within 100 meters, or aboard a specific vessel she is currently on, but does not give precise locations of individuals. This ability offers broad awareness, not precise targeting.
 
 ---
-### **Stasis Wound: The Hollowed Heart**
+## **Stasis Wound: The Hollowed Heart**
 
-#### **Narrative Description**
+### **Narrative Description**
 The event that led to your long slumber didn't break you; it hollowed you out. Something vast and chaotic was forced into the deepest part of your mind, and to contain it, your own spirit built a prison of perfect, cold silence around it. Now, you feel... muted. Distant. You perceive the emotions of others with flawless, clinical clarity, like a mirror reflecting a fire you can no longer feel the warmth of. Your own joy, sorrow, and anger are faint echoes from a distant room, their passion dampened by the profound stillness within. This emotional numbness makes your mind a fortress, but it has also severed your connection to the very feelings that once drove you. In moments of extreme need, you can choose to briefly project this internal silence outward, creating a sanctuary of calm for your allies, but you know that doing so only reinforces the walls of your own internal prison, leaving you feeling even more empty than before.
 
-#### **Mechanical Effects**
+### **Mechanical Effects**
 This condition represents the permanent psychic scarring from containing a catastrophic mental event.
 
 *   **Emotional Detachment:** Your inability to genuinely connect with your own positive emotions makes it difficult to inspire them in others. You suffer a persistent **-2 penalty** on all **Persuasion checks made to improve a creature's attitude or to inspire allies**. This penalty does not apply to checks made to intimidate, haggle, bribe or any other applications not requiring emotional connection.
