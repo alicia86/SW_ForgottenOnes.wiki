@@ -54,7 +54,6 @@ Your Mandalorian iron will, however, allows you to push past the pain in moments
 ### Mechanical Effects
 This condition represents the incomplete healing of a fatal lightsaber wound with the following effects:
 * **The Cold Scar:** Wes suffers a persistent **-2 penalty to his Will Defense**, but only against Force Powers that have the **[dark side]** descriptor.
-
-**Iron Will**: Drawing on his Mandalorian discipline, Wes can push through the pain of his old wound to ensure a critical action succeeds.
-* **Benefit**: Once per encounter, as a **Free Action**, Wes may choose to **re-roll** one failed **attack roll, Athletics check, or Endurance check**. He must accept the result of the second roll.
-* **Cost**: Immediately after using this ability, he moves **-1 step** down the Condition Track. This is a normal penalty and can be removed via the Recovery action.
+* **Iron Will**: Drawing on his Mandalorian discipline, Wes can push through the pain of his old wound to ensure a critical action succeeds.
+     * **Benefit**: Once per encounter, as a **Free Action**, Wes may choose to **re-roll** one failed **attack roll, Athletics check, or Endurance check**. He must accept the result of the second roll.
+     * **Cost**: Immediately after using this ability, he moves **-1 step** down the Condition Track. This is a normal penalty and can be removed via the Recovery action.
