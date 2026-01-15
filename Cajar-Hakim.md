@@ -5,8 +5,8 @@
 **Era of Origin:** Old Republic (Mandalorian Wars Era)
 
 **Character Links:**
-* [Character Background](https://docs.google.com/document/u/0/d//)
-* [Character Sheet](https://docs.google.com/spreadsheets/u/0/d/)
+* [Character Background](https://docs.google.com/document/d/1nB4dbtZmzNFPWt65C-MVHY_GbcABHiLjM8TIIMc3rqI/preview)
+* [Character Sheet](https://docs.google.com/spreadsheets/d/1vmPkCZJftCkXOcdZv-IH0XRDOdx6wyQvv_XNs0yx9Ko/preview)
 <br clear="left"/>
 
 ---
