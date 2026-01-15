@@ -28,16 +28,22 @@ Despite his genius, Lis has a profound disdain for bureaucracy and paperwork, vi
 
 ---
 
+Excellent additions. The description and mechanics have been updated to reflect these details.
+
+---
+
 ## **Signature Item: Graviton™ Boots**
 ### **Lore & Description**
-A product of the High Republic's technological optimism, the **Graviton™ Boots** are a marvel of advanced repulsorlift and gravitic-field technology. Marketed by the ambitious *Stellar Innovations, Inc.* as the "future of movement," these boots were designed for high-altitude construction crews and zero-G salvage operators. Lis Garah "procured" this prototype pair through his contacts in 'The Hushed Noise' and has since modified them extensively, bypassing the standard model's power limiters and refining its emergency protocols.
+A product of the High Republic's technological optimism, the **Graviton™ Boots** are a marvel of advanced repulsorlift and gravitic-field technology. Marketed by the ambitious *Stellar Innovations, Inc.* as the "future of movement," these boots were initially tested as a prototype solution for high-altitude construction crews working on the majestic **Starlight Beacon**. While effective, the boots proved far too costly for mass production, and a general recall was issued.
+
+Lis Garah, never one to let brilliant technology go to waste, "misplaced" a few pairs during the recall, diverting them to his contacts in 'The Hushed Noise'. In exchange, the organization scrubbed the records of a single pair and provided Lis with a falsified ownership license. He has since modified his prototype extensively, bypassing the standard model's power limiters and refining its emergency protocols.
 
 The boots themselves are sleek and ergonomic, with polished durasteel plates covering a reinforced frame. Glowing blue energy conduits run along the sides, humming with a quiet, contained power. For Lis, they are more than a tool; they are a philosophical statement—a testament to his belief that with the right application of technology, even the fundamental laws of the galaxy, like gravity, are merely suggestions to be improved upon.
 
 ### **Mechanical Properties**
 
 *   **Graviton™ Grip:** When moving on a flat metallic or magnetic surface (such as a ship's hull or wall), Lis can move at his normal speed. When climbing or scaling a metallic surface, he moves at half his speed as a move action. The boots provide a grip equivalent to a Strength score of 20 for the purposes of resisting being pushed or pulled from the surface.
-*   **Graviton™ Repulsor:** This footwear allows the wearer to float a short distance above the ground. Repulsor Boots use a tiny repulsorlift unit in the sole of each boot to elevate the wearer up to **0.5 meters above the ground**. With careful manipulation and positioning of one's feet, the boots can be used to move, but users cannot exceed a **movement rate of 2 squares per round** with this method. Although they are not an optimal method of travel, Repulsor Boots are a great aid in climbing, granting the wearer a **+10 Equipment bonus to Climb checks**. 
+*   **Graviton™ Repulsor:** This footwear allows the wearer to float a short distance above the ground. Repulsor Boots use a tiny repulsorlift unit in the sole of each boot to elevate the wearer up to **0.5 meters above the ground**. With careful manipulation and positioning of one's feet, the boots can be used to move, but users cannot exceed a **movement rate of 2 squares per move action** with this method. Although they are not an optimal method of travel, Repulsor Boots are a great aid in climbing, granting the wearer a **+10 Equipment bonus to Climb checks**.
 *   **Emergency Graviton™ Pulse:** **Once per day**, when Lis would be knocked prone as a result of falling or being forcibly moved, he can activate the pulse as a **Reaction** to immediately land on his feet. Additionally, he reduces his falling damage by half for this instance.
 *   **Graviton™ Leap:** **Once per encounter**, as a **Standard Action**, Lis can charge the boots to gain a fly speed of **6 squares** for the remainder of his turn. He must end his movement on a solid surface, or he will fall at the end of his turn.
 
