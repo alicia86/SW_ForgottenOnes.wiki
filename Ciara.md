@@ -1,7 +1,7 @@
 <img src="https://github.com/alicia86/SW_ForgottenOnes/blob/main/Image_Resources/PCs/ciara.jpg?raw=true" alt="Ciara" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 # **Ciara**
-**Player:** Syoca
+**Player:** Syoca <br />
 **Era of Origin:** Old Republic (Jedi Civil War, c. 3957 BBY)
 
 **Character Links:**
