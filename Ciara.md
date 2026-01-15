@@ -41,7 +41,7 @@ The event that led to your long slumber didn't break you; it hollowed you out. S
 #### **Mechanical Effects**
 This condition represents the permanent psychic scarring from containing a catastrophic mental event.
 
-*   **Emotional Detachment:** The inability to connect with your own feelings makes it difficult to inspire or connect with others. Ciara suffers a persistent **-2 penalty** on all **Persuasion** checks.
+*   **Emotional Detachment:** Your inability to genuinely connect with your own positive emotions makes it difficult to inspire them in others. You suffer a persistent **-2 penalty** on all **Persuasion checks made to improve a creature's attitude or to inspire allies**. This penalty does not apply to checks made to intimidate, haggle, bribe or any other applications not requiring emotional connection.
 *   **Psychic Fortress:** Your mind is a cold, orderly prison that is difficult to assault. Ciara gains a persistent **+2 bonus** to her **Will Defense**, but only against effects that have the **[mind-affecting]** descriptor.
 *   **Zone of Silence:** By drawing on the power that contains the caged chaos, Ciara can impose her internal numbness on the world around her.
     *   **Benefit:** Once per encounter, as a **Standard Action**, Ciara can create a 4-square-radius burst centered on herself that lasts for the remainder of the encounter. All creatures within this area (including Ciara) gain a **+5 bonus to their Will Defense against [mind-affecting] effects**.
