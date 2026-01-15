@@ -28,7 +28,7 @@ Cajar's life has been marked by a pattern of abandonment, with mentors and guard
 
 ---
 
-## **Signature Item: Vigil's Remnant (Final Version)**
+## **Signature Item: Vigil's Remnant**
 ### **Lore & Description**
 A simple, dark grey cloak of a heavy, durable weave, recovered from the body of a fallen Revanchist Jedi Knight whom Cajar knew in his youth. The Knight perished not in glorious battle, but alone in a bombed-out triage center on Serroco, surrounded by the dead he had tried to save. Cajar feels the echoes of the dead bound to the fabric—not as active spirits, but as residual impressions of grief, desperate vigil, and selfless perseverance. He does not command these echoes; he heeds their pleas.
 
