@@ -1,4 +1,4 @@
-What follows is a data packet provided by Eve to Wes during his initial investigation into Marina's whereabouts while they were adrift in the Kinooine System.
+What follows is a data packet provided by Eve to Wes during his initial investigation into Marina's whereabouts while the *Venture* was adrift in the Kinooine System prior to arriving at Bespin.
 
 ## **DATA PACKET**
 
