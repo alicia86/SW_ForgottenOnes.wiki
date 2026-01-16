@@ -38,9 +38,12 @@ The following areas have been documented by the crew since their awakening.
 
 ### **Main Deck**
 
-#### **The Atrium (Observation Deck)**
+#### The Cockpit (Bridge)
+The cockpit is a compact, forward-facing command center characterized by its tactical layout and the massive, armored viewports that dominate the forward bulkhead. The center of the room features a recessed command well containing centralized command chair and multi-use, customizable stations, which are surrounded by a dizzying array of touchscreen panels. This is the primary manifestation point for Eve’s holographic avatar, who projects herself with high-fidelity clarity to deliver mission-critical data.
 
-The Atrium is a standalone, wide-open chamber that functions as an observation deck. It is designed to provide a sense of openness and perspective during long-duration voyages, featuring specialized high-transparency viewports that offer an unobstructed view of the surrounding starscape. Central to the room is series of hydroponics planters, currently empty, where various flora can be grown.
+#### Primary Airlock & Docking Ring
+This transitional space is the ship's primary umbilical for connecting to stations or other vessels. It is a functional, utilitarian corridor where the air often smells faintly of recycled oxygen and ionized particles. The walls are lined with recessed alcoves containing specialized Environmental Suits (E-Suits) behind transparent magnetic seals. As the Venture is too large for planetary landings, this remains the only point of entry for personnel. 
+This airlock was the site of the violent breach by the *Aether* boarding party; scorch marks and the metallic tang of burnt insulation from the initial boarding attempt linger near the heavy pressure doors.
 
 #### **Workshop**
 
@@ -50,9 +53,11 @@ The workshop is a gritty, hardworking space characterized by heavy-duty hydrauli
 
 Located adjacent to the workshop, the recreation room is designed for crew psychological well-being. It features comfortable seating and softer ambient lighting, providing a reprieve from the industrial hum of the ship’s engines. This room serves as a decompression zone, offering a social space for the crew to gather away from the sterile environments of the medical and command decks.
 
-#### **Medbay**
 
-The Medba is a sterile, brightly lit environment designed for high-stakes recovery. It is dominated by a single primary surgical bed situated under a sophisticated diagnostic sensor array, also called the Auto-doc. The room also features two advanced medical cryo-units—specialized intensive care chambers designed for rapid healing rather than long-term stasis. The air is kept noticeably cooler here, smelling of antiseptic and the sharp ozone of active scanning fields. This wing is equipped to handle everything from basic first aid to complex physiological trauma.
+#### **The Atrium (Observation Deck)**
+
+The Atrium is a standalone, wide-open chamber that functions as an observation deck. It is designed to provide a sense of openness and perspective during long-duration voyages, featuring specialized high-transparency viewports that offer an unobstructed view of the surrounding starscape. Central to the room is series of hydroponics planters, currently empty, where various flora can be grown.
+
 
 #### **The Stasis Core (Cryogenics)**
 
@@ -73,6 +78,10 @@ The crew's living quarters are split into two mirrored sections. Each barracks c
 #### **Galley & Common Room**
 
 The aft-most social area, the galley is equipped with a high-end food synthesizer and a central communal table. This space is designed for communal dining and serves as the primary location for non-operational discussions. The room features a large view port window surrounded by several tables and chairs. The synthesizer is capable of producing a variety of nutritional options, making the galley the most lived-in and humanized part of the ship.
+
+#### **Medbay**
+
+The Medbay is a sterile, brightly lit environment designed for high-stakes recovery. It is dominated by a single primary surgical bed situated under a sophisticated diagnostic sensor array, also called the Auto-doc. The room also features two advanced medical cryo-units—specialized intensive care chambers designed for rapid healing rather than long-term stasis. The air is kept noticeably cooler here, smelling of antiseptic and the sharp ozone of active scanning fields. This wing is equipped to handle everything from basic first aid to complex physiological trauma.
 
 ### **Lower Tier: Engineering**
 
