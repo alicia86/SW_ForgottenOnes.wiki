@@ -8,36 +8,30 @@ This page serves as a chronological index for all session logs from the **Star W
 
 This section contains the solo "Bluebook" adventures for each character before the main story begins.
 
-### Prelude: The Price of a Vision (Varda)
-* **Summary:** Set shortly before her disappearance, Varda Nisyren undertakes a tense investigation on the world of Backlash to prevent a predicted assassination. Using her unique Force abilities, she protects her found family, Lyra and Araden Kryz, in a race against time.
-* **[Read the Full Log Here](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Varda.md)**
-
-### Prelude: The Sunken Star of Xylos (Iyola)
-* **[Read the Full Log Here](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Iyola.md)**
-
-### Prelude: Ghost of the *Devastation* (Vaeros)
-* **[Read the Full Log Here](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Vaeros.md)**
-
-### Prelude: The Static on the Line (Dryzan)
-* **[Read the Full Log Here](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Dryzan.md)**
+* **Prelude: The Price of a Vision** (Varda)
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Varda.md)**
+	> Set shortly before her disappearance, Varda Nisyren undertakes a tense investigation on the world of Backlash to prevent a predicted assassination. Using her unique Force abilities, she protects her found family, Lyra and Araden Kryz, in a race against time.
+* **Prelude: The Sunken Star of Xylos** (Iyola)
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Iyola.md)**
+* **Prelude: Ghost of the *Devastation*** (Vaeros)
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Vaeros.md)**
+* **Prelude: The Static on the Line** (Dryzan)
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_BB_Prelude-Dryzan.md)**
 
 *More preludes coming soon...*
 
 ---
-
-## Chapter One: Awakening
-
-The campaign begins with the abrupt and violent awakening of Wes Del-Fin, Iyola Kett, Dryzan Kar'dola, Vaeros Halcyon, and Varda Nisyren aboard the *Venture*. Ripped from cryo-stasis by an emergency protocol, the group is immediately crippled by severe hibernation sickness, suffering from profound physical weakness and total blindness. Guided only by the voice of the ship’s AI, Eve, they are forced to administer an experimental medical stimulant just as a hostile boarding party from the slaver vessel *Aether* breaches the ship’s airlock. In the scramble to reclaim their gear and defend the vessel, the crew discovers their personal data has been erased and their currency replaced by mysterious, untraceable gemstones.
-
-Despite their disorientation, the group pushes back the boarders and infiltrates the *Aether* to rescue those held captive. They successfully recover Nadia, a young Mandalorian woman, and a technician named Misha Vorne. The escape is narrow and costly; a technician named Derek gives his life to ensure the crew can bypass security and retreat to the *Venture*. As the ship's automated systems engage and jump the ancient vessel into hyperspace, the crew is left to process a series of staggering revelations.
-
-They have awakened in the year 1 BBY, a dark era where the Galactic Empire has replaced the Republic and the Jedi have vanished into legend. The passage of time has been different for each of them—Wes has been in stasis for nearly a decade, while Iyola’s sleep spanned over two centuries, and Varda’s lasted for more than six hundred years. As the temporary energy of the stimulants vanishes, the crew is overcome by a sudden, forced sedative sleep, leaving them to drift through hyperspace in total darkness.
-
-* **[Read the Full Log Here](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch1_Awakening.md)**
-
+## Chapters
+* **[[Chapter One: Awakening|Chapter-01]]**
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch1_Awakening.md)**
+* **[[Chapter Two: Silent Drift|Chapter-02]]**
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch2_Silent-Drift.md)**
+* **Chapter Three: Beneath the Glare** (In Progress)
+	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch3_beneath-the-glare.md)**
+	
 ---
 
-## Chapter Two: Silent Drift
+### Chapter Two: Silent Drift
 
 Following their second awakening in the uninhabited Kinooine system, the crew of the *Venture* finally begins to recover from the physical trauma of stasis. While the ship’s solar collectors drink in the energy of a local star to recharge critical power cells, Wes, Iyola, Vaeros, and Varda share a tense meal in the galley, comparing the vast disparities in their displacement through time—ranging from a single decade to over six centuries. In the quiet of the ship, Wes discovers that official records for his loved ones ended with the Jedi Purge, while Iyola uncovers a mysterious crystalline tool in a decommissioned workshop.
 
@@ -49,7 +43,7 @@ Upon arrival at Bespin, the *Venture* is guided into a private industrial bay in
 
 ---
 
-## Chapter Three: Beneath the Glare
+### Chapter Three: Beneath the Glare
 
 (In Progress) 
 
