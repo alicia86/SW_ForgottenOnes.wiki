@@ -1,6 +1,6 @@
 # **The Venture**
 
-**Designation:** *Venture* (No official class designation identified; customized modular transport)
+**Designation:** *Venture* (No official class designation identified; customized modular transport) <br />
 **Primary AI:** [[Eve| The-Venture-&-Eve-AI#the-ai-eve]]
 
 ---
@@ -34,7 +34,7 @@ The ship is approximately **75 meters in length**, placing it in the light cruis
 
 The following areas have been documented by the crew since their awakening.
 
-[[/images/maps/Venture_modified.jpg|Venture Deck Plan]]
+![Venture Deck Plan](https://raw.githubusercontent.com/wiki/alicia86/SW_ForgottenOnes/images/maps/Venture_modified.jpg)
 
 ### **Main Deck**
 
