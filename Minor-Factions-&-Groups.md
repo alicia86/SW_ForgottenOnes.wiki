@@ -4,7 +4,7 @@ This section outlines smaller, yet influential, organizations and factions that 
 
 ## **[[Clan Skirata]]**
 
-## **[Clan Skirata](Clan-Skirata#Kando's-Coursers)**
+### [[Kando's Coursers| Clan-Skirata#kandos-coursers]]
 Kando's Coursers is a high-end, discreet Mandalorian-run security and 'problem-solving' firm operating from a meticulously maintained facility in Cloud City's Port Town district. Publicly, they offer elite security, asset retrieval, and information brokerage, enjoying a reputation for ruthless efficiency and discretion. 
 
 ***
