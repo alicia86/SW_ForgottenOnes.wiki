@@ -12,7 +12,7 @@ As "Forgotten Ones" awakened from distant pasts, the galaxy you now inhabit is f
 
 ## Navigate the Archives
 
-To explore our galaxy's lore, please use the navigation links below or the sidebar (if your GitHub Wiki theme provides one). Pages will be updated as our story progresses and new information is discovered.
+To explore our galaxy's lore, please use the navigation links below or the sidebar. Pages will be updated as our story progresses and new information is discovered.
 
 **Key Sections:**
 *   **[[Campaign Information]]**
@@ -21,16 +21,14 @@ To explore our galaxy's lore, please use the navigation links below or the sideb
     *   [[Character Generation]]
 *   **Characters**
     *   [[Player Characters (The Forgotten Ones)|Characters ‐ PCs]]
-    *   Non-Player Characters (NPCs)|Non-Player Characters - *Profiles of significant allies, adversaries, and neutral parties encountered.*
-        *   [[Notable Allies]]
-        *   [[Notable Adversaries]]
-        *   [[Neutral Parties & Persons of Interest]]
+    *   [[Notable Allies]]
+    *   [[Notable Adversaries]]
+    *   [[Neutral Parties & Persons of Interest]]
 *   **Factions & Organizations**
     *   [[Minor Factions & Groups]] - *Other notable groups encountered.*
 *   **[[Worlds & Locations]]** - Notable Systems & Planets
 *   **History & Lore**
     *   [[The Archives]] - Session Logs
-    *   [[The Glorious Purpose - Theories & Revelations|The Glorious Purpose]]
     *   [[Timeline of Known Galactic Events|Known Galactic Events]] (Campaign Relevant)
 *   **Technology & Artifacts**
     *   [[The Starship Venture (Eve AI)|The Venture & Eve AI]]
