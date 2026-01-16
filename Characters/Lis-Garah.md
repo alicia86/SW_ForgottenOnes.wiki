@@ -18,10 +18,10 @@
 * **Role/Class:** Expert Engineer
 * **Appearance:** An average-looking human with brown eyes, dark brown hair, and pale skin from long periods working indoors or on ships. His hands are covered in scars and callouses from his work. He typically wears a yellow jumpsuit made of tough fabric, often stained with oil and singed from arc welders, accompanied by various work tools.
 
-### **Concept**
+## **Concept**
 Lis Garah is a brilliant engineer obsessed with the technological marvels of the High Republic, particularly the Starlight Beacon. He is socially inept and finds interacting with organics to be confusing and inefficient, preferring the straightforward logic of droids. A dedicated technophile, he believes there is no bad technology, only improper use, and disdains those who reject technological advancement. This preference for machines extends to his best companion, a salvaged T3-series utility droid named 'Clocked'.
 
-### **Backstory**
+## **Backstory**
 Lis is a product of the High Republic's golden age of ambition and progress, viewing the era as one of boundless hope. His greatest pride is having been one of the millions of minds who contributed to the construction of the Starlight Beacon, a project he sees as an eternal testament to the Republic's greatness.
 
 Despite his genius, Lis has a profound disdain for bureaucracy and paperwork, viewing it as an insane and unnecessary obstacle to getting his job done. This has led him to falsify digital records and add unapproved modifications to his projects, either to test new theories or sabotage competitors. He learned many of his skills, both legal and otherwise, from his first boss and mentor, Foreman Molekh. To get around regulations, Lis often makes under-the-counter deals with a black market organization known as 'The Hushed Noise' to acquire restricted tools or sell surplus materials for extra cash.

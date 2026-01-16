@@ -14,7 +14,7 @@
 * **Role/Class:** Mandalorian Warrior / Force Sensitive (Empath)
 * **Appearance:** A young woman with a resilient but guarded demeanor. She is typically seen in her personal *beskar'gam*—Mandalorian armor colored black with dark blue trim—which was recovered from the vessel *Aether*.
 
-### **Backstory**
+## **Backstory**
 
 Nadia was first encountered by the crew of the *Venture* as a captive aboard the vessel *Aether*. Her presence was discovered when her powerful telepathic distress cry reached the Force-sensitives among the newly awakened Sleepers, acting as a catalyst for their rescue mission. During the escape, she suffered the loss of a close companion, the technician [[Derek Reede|Notable-Allies#derek-reede]], whose sacrifice triggered a profound psychic shockwave that momentarily overwhelmed her.
 

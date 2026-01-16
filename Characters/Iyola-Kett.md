@@ -18,10 +18,10 @@
 * **Role/Class:** Scout / Explorer
 * **Appearance:** Iyola is a tall (5’10”) athletic female human with light brown hair and gray eyes. She tends to keep her hair out of her face in a casual bun or ponytail. She’s particularly fond of her turquoise-green synthleather jacket. It’s not only useful, she thinks she looks great in it.  She’s always in motion, chatty, and smiles often.
 
-### **Concept**
+## **Concept**
 A scrappy, thrill-seeking scout, exploring and opening Wild Space for the Great Works of the High Republic, while also accomplishing a few things for herself along the way. She is an adrenaline addict and a charming dilettante, prone to ditching her responsibilities in favor of adventure.
 
-### **Backstory**
+## **Backstory**
 Born into a family of academics on the planet Rhinnal, Iyola's temperament was always different. She eschewed her family's studious nature for the thrill of speeding across ice floes. She eventually ditched a graduate course her parents arranged for her and joined a Republic scouting and expeditionary group to explore the Outer Rim.
 
 While she thrived on the novelty and risk of exploration, she found the bureaucracy of the group to be burdensome. This led her to explore more on her own, following up on experiences she found thrilling, a path that would eventually lead to the fateful discovery that placed her in stasis.

@@ -18,10 +18,10 @@
 * **Role/Class:** Jedi
 * **Appearance:** A Zeltron woman with vibrant magenta skin, cobalt blue hair that falls halfway down her back, and eyes that are a near-crimson hue. She has an athletic build and stands at 5'8", typically seen in traditional Jedi attire.
 
-### **Concept**
+## **Concept**
 Ciara is a gifted, if reckless and cocky, Zeltron Jedi who joined the Order for less than selfless reasons. Though her command of the Force is extraordinary, her powerful empathic abilities are a double-edged sword, often overwhelming her and leading her to seek quick, sometimes ethically questionable, solutions to end the suffering of others. Haunted by a past failure where she accidentally inflicted trauma by Force-manipulating a friend's grief, she now relies on the guidance of her superiors to keep her more impulsive and unorthodox methods in check.
 
-### **Backstory**
+## **Backstory**
 Raised within the Jedi Order, Ciara's powerful Zeltron empathy made her acutely aware of the emotional state of everyone around her, driving her with a profound need to alleviate suffering wherever she found it. This innate desire often clashed with the Jedi's more detached philosophies. Her early training was marked by a constant struggle between her natural inclinations and the rigid discipline of the Order.
 
 This conflict came to a head when, after a friend suffered a terrible loss, Ciara used her Force abilities to crudely "fix" their grief, replacing it with an unnatural happiness. The resulting psychic backlash was horrifying for all involved, nearly resulting in her expulsion from the Order. Only the intervention of her master, Sarya, who argued that Ciara's actions were born of a misguided compassion, allowed her to continue her training.

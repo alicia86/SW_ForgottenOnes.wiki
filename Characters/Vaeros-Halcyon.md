@@ -18,10 +18,10 @@
 * **Role/Class:** Imperial Inquisitor / Dark Acolyte / Duelist
 * **Appearance:** A young man with long, wavy blond hair and hazel eyes that shift to amber with strong emotion. A long scar runs from his left cheekbone to his jawline, a memento from Darth Vader. His Inquisitor attire is a blend of warrior and aristocratic design in black and crimson.
 
-### **Concept**
+## **Concept**
 An intellectually arrogant and independent-minded Inquisitor who is obsessed with understanding the totality of the Force—Light, Dark, and forgotten traditions. He believes ancient Force-users held insights that both the Jedi and Sith have lost, and he seeks to master the Force not through raw power alone, but through forbidden knowledge.
 
-### **Backstory**
+## **Backstory**
 Once a disciplined Jedi Padawan, Vaeros grew disillusioned with the Order's stagnation and joined a secret group of Dark Acolytes under Count Dooku during the Clone Wars. He became a master of the Makashi dueling form and a respected tactician. After the rise of the Empire and the defeat of his Separatist holdout, he was given an ultimatum by Darth Vader: serve the Inquisitorius, or die.
 
 Now the Eleventh Brother, Vaeros chafes under Imperial dogma but uses his position to continue his secret quest for ancient Force lore. This obsessive hunt for power and knowledge eventually puts him on a collision course with his superiors and leads to the catastrophic event that places him in stasis.

@@ -18,10 +18,10 @@
 * **Role/Class:** Mandalorian Warrior / Force-Sensitive
 * **Appearance:** An imposing figure at 2m tall, Wes's strong frame is hidden by his Mandalorian armor. He has short dark hair and dark eyes. His movements are fluid despite his size. He carries a heavy blaster pistol and conceals a lightsaber in a custom bracer compartment for quick deployment.
 
-### **Concept**
+## **Concept**
 A Mandalorian warrior from a prominent clan who discovers he is Force-sensitive. To protect his clan from Imperial scrutiny, he strikes out on his own, seeking to understand his new abilities. He is torn between the aggressive, martial teachings of an ancient Mandalorian Warmaster's holocron and the calmer guidance of a Jedi Master mentor, trying to find a balance between the two philosophies.
 
-### **Backstory**
+## **Backstory**
 Wes grew up as a warrior in a powerful Mandalorian clan during the Galactic Civil War's early days. At age sixteen, on his first solo mission, he met a Jedi Padawan named Marina "Rin" Cloudspinner and discovered both his own Force sensitivity and a powerful bond with her. After the mission, he was slated to train with the Altisian Jedi, but Order 66 shattered the galaxy.
 
 He left the Altisians to protect them and his own clan, traveling to the Unknown Regions. During this time, he was guided by two holocrons: one from a Jedi Master Ven, and another he found belonging to a 4,000-year-old Mandalorian Warmaster named Travist Lah. He eventually found a new mentor in Jedi Master Chase Davion. For years, he worked with the Hidden Path, helping other Force-sensitives escape the Empire. His last memory before stasis is of a mission for the Path on Corellia, after which his memories become patchy and incomplete.

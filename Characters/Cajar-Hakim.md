@@ -18,10 +18,10 @@
 * **Role/Class:** Medic / Jedi Initiate
 * **Appearance:** A relatively tall Human with a slim but fit build. He has short raven hair, blue eyes, and tanned skin. He is often seen in his assigned work uniform but prefers monochrome sets of clothing in social settings.
 
-### **Concept**
+## **Concept**
 Cajar is a cynical contemplative who struggles with past resentments towards abandonment and failure. Hiding behind a timid facade, he secretly desires to be greater than others expected him to be.
 
-### **Backstory**
+## **Backstory**
 A former Jedi Initiate, Cajar failed to be selected as a Padawan due to self-inflicted stress and was subsequently assigned to the auxiliary departments of the Jedi Order, primarily serving as a medic and botanist. His connection to the Force is not one of raw power, but a subtle, acute sensitivity to life, pain, and emotional undercurrents, a gift that has often kept him on the periphery of the Order.
 
 Cajar's life has been marked by a pattern of abandonment, with mentors and guardians consistently departing, leaving him with a deep-seated resentment towards institutions that treat people as temporary assets. He came of age during the Mandalorian Wars, witnessing the departure of the Revanchists from Dantooine where he sensed the dark undertones of their crusade. He later treated the wounded Jedi returning from the war, solidifying his belief that being "right" in his choice not to follow them did not make him whole, but only left him behind as others decided the future. This fear of being left behind, coupled with a quiet hunger to prove his worth, defines his internal conflict.

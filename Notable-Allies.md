@@ -2,7 +2,7 @@
 
 This section catalogs the individuals who have aided, or are currently allied with, the crew of the *Venture*. 
 
-**[ [A](#a) | [C](#c) | [D](#d) | [G](#g) | [K](#k) | [M](#m) | [N](#n) | [V](#v) ]**
+**[ [A](#a) | [C](#c) | [D](#d) | [G](#g) | [K](#k) | [M](#m) | [N](#n) | [S](#s) | [V](#v) ]**
 
 ---
 
@@ -11,7 +11,7 @@ This section catalogs the individuals who have aided, or are currently allied wi
 <img src="https://i.ibb.co/5Xsqzqdw/Arno-Skirata.png?cache=20260115" alt="Arno Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Arno Skirata**
-* **Status:** Active | Clan Skirata
+* **Status:** Active | [[Clan-Skirata]]
 * **Role:** Lead Enforcer / Handler
 * **Description:** A towering, stoic Mandalorian who serves as the primary field lead for Kando's Coursers. Arno rarely speaks, communicating through brief vocoder bursts or tactical hand signals. <br clear="left"/>
 
@@ -22,9 +22,9 @@ This section catalogs the individuals who have aided, or are currently allied wi
 <img src="https://i.ibb.co/q3n2c53K/89401188.png?cache=20260116" alt="Corky" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Corran "Corky" Tyne**
-* **Status:** Active | Kando's Coursers
+* **Status:** Active | [[Kando's Coursers| Clan-Skirata#kandos-coursers]]
 * **Role:** Lead Pilot
-* **Description:** A veteran pilot working for Kando's Coursers. A "cheerful cynic" in his 40s who operates for Ghurn Skirata out of a deep-seated life debt. He is a preternaturally gifted flyer who favors a worn synth-leather flight jacket.<br clear="left"/>
+* **Description:** A veteran pilot and head of the agency's flight operations. A man in his 40s with the crinkled eyes of a career flyer, Corky is a "cheerful cynic" who favors a worn synth-leather flight jacket. Despite his easy smile, he is a preternaturally gifted pilot who operates for Ghurn Skirata out of a deep-seated life debt.<br clear="left"/>
 
 ---
 
@@ -51,8 +51,8 @@ This section catalogs the individuals who have aided, or are currently allied wi
 <img src="https://i.ibb.co/mr5QZ1jj/Ghurn-Skirata.png?cache=20260116" alt="Ghurn Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **[[Ghurn Skirata]]**
-* **Status:** Active | Clan Skirata
-* **Role:** Chief of Operations / Patron
+* **Status:** Active | [[Clan-Skirata]]
+* **Role:** Chief of Operations [[Kando's Coursers| Clan-Skirata#kandos-coursers]] / Patron
 * **Description:** The "Old Bear" and leader of the Skirata branch on Bespin. He has provided the crew with sanctuary and identities, citing a debt of honor.<br clear="left"/>
 
 ---
@@ -62,12 +62,12 @@ This section catalogs the individuals who have aided, or are currently allied wi
 <img src="https://i.ibb.co/q3RFntLm/Kella.png?cache=20260116" alt="Kella" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Kella Skirata**
-* **Status:** Active | Clan Skirata
+* **Status:** Active | [[Clan-Skirata]]
 * **Role:** Enforcer
-* **Description:** A disciplined Mandalorian warrior known for a harsh, professional demeanor. She often serves as a tactical guide for "special assets," ensuring protocols are strictly maintained.<br clear="left"/>
+* **Description:** A disciplined Mandalorian warrior and full member of the clan. Kella is known for a professional demeanor that is often described as harsh or devoid of warmth, frequently communicating through a sharp, vocoder-filtered voice. She serves as a tactical guide and guard for "special assets," ensuring that protocols are strictly maintained and diversions are kept to a minimum.<br clear="left"/>
 
 ### **Kiera Skirata**
-* **Status:** Active | Clan Skirata
+* **Status:** Active | [[Clan-Skirata]]
 * **Role:** Clan Member
 * **Description:** The younger daughter of Marina Cloudspinner, adopted by Storn and Ghurn Skirata. Her connection to Wes Del-Fin’s past makes her a figure of significant personal importance to the crew.<br clear="left"/>
 
@@ -88,9 +88,21 @@ This section catalogs the individuals who have aided, or are currently allied wi
 <img src="https://i.ibb.co/tfvp149/Nadia-Skirata.png?cache=20260115" alt="Nadia Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **[[Nadia Skirata]]**
-* **Status:** Active | Clan Skirata
+* **Status:** Active | [[Clan-Skirata]]
 * **Role:** Clan Member / Bridge to Past
 * **Description:** The eldest daughter of [[Marina Cloudspinner]]. Rescued from the *Aether*, she is currently recovering from severe psychological trauma under the protection of her uncle.<br clear="left"/>
+
+---
+
+<a name="s"></a>
+
+<img src="https://i.ibb.co/spwZcLC5/61258731.png&cache=20260116" alt="Serena Foss" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+
+### **Serena Foss**
+
+* **Status:** Active | [[Kando's Coursers| Clan-Skirata#kandos-coursers]]
+* **Role:** Front-of-House Manager / Civilian Liaison
+* **Description:** The impeccably professional face of Kando’s Coursers. Serena handles the "soft" side of the agency's operations on [[Bespin]], including client intake, mission briefings, and legal shielding for the clan. Formerly a high-level logistics coordinator for the Xylos Shipping Guild, she was recruited by Ghurn Skirata for her unflappable composure and competence. She acts as the primary administrative contact for the crew, having issued their temporary cover identities and coordinated the secure conversion of their gemstones into local credits. Her calm, measured "Velvet Hammer" demeanor allows her to navigate complex social and corporate environments with grace.
 
 ---
 
@@ -111,6 +123,6 @@ This section catalogs the individuals who have aided, or are currently allied wi
 * **Description:** A Nightsister from the era before the Great Sith Wars, seeking a new path for her abilities in this strange new galaxy.<br clear="left"/>
 
 ### **Vekka**
-* **Status:** Active | Kando's Coursers
+* **Status:** Active | [[Kando's Coursers| Clan-Skirata#kandos-coursers]]
 * **Role:** Lead Slicer
-* **Description:** The agency’s primary cyber-security specialist. A "digital ghost" who maintains the agency's anonymity and is currently investigating the *Venture's* ancient data cores.<br clear="left"/>
+* **Description:** The agency’s primary cyber-security specialist and information architect. While rarely seen outside the secure server rooms of the Compound, Vekka is the "digital ghost" that maintains the agency's anonymity. He is currently conducting a deep-system technical debrief of the *Venture*.<br clear="left"/>

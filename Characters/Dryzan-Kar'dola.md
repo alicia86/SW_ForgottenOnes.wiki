@@ -18,10 +18,10 @@
 * **Role/Class:** Smuggler / Pilot
 * **Appearance:** Dryzan looks perpetually rough, as if he's been up late drinking and got no sleep. His dark hair is messy and tangled, stubble lines his cheeks, and his dark eyes look slightly sunken in. He has a sickly sounding cough that never quite seems to clear his lungs. He is often seen in a once-smart shirt with a dark suit vest, very durable knee-high boots, and a large overcoat. A small pair of red-tinted pince-nez are often clamped onto the bridge of his nose, though mostly for appearances. He usually keeps his antennapalps hidden to pass as human.
 
-### **Concept**
+## **Concept**
 A smuggler and pilot from the High Republic era, Dryzan is a man out of time. He awakens in a galaxy where all of his old contacts are dead, his secret routes have shifted into nothingness, and his knowledge is mostly useless. Beneath a cynical and roguish exterior lies a hidden heart of gold, struggling to find a new purpose in a baffling new reality.
 
-### **Backstory**
+## **Backstory**
 Dryzan was once a competent smuggler who made his living distributing the then-new "death sticks" that had become popular on his homeworld of Balosar. Now, thrust into the era of the Galactic Empire, he finds himself adrift. He is a survivor who uses humor as a defense mechanism and expressive hand gestures to draw attention and misdirect. His ultimate goal is to find a score big enough to finally go legitimate, but he is haunted by the past and the choices he made to survive.
 
 ---

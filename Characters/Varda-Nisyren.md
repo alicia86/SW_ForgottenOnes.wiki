@@ -18,10 +18,10 @@
 * **Role/Class:** Nightsister (Defected) / Support / Seer
 * **Appearance:** A 5’5” older woman, with braided white hair down to the middle of her back. Withered and old but with a presence of steel. She has violet eyes, and black tattoos on her face and arms that have been redone to look like flowering vines.
 
-### **Concept**
+## **Concept**
 A woman steeped in ideals and built by tradition and virtues. Brought up in a secluded cult and indoctrinated from a small age. However, she had a shock that shook her ideals and forced her to re-evaluate all that she knew. This is her story of learning and proving that no matter how steeped you are in your ways, change is possible.
 
-### **Backstory**
+## **Backstory**
 Varda was born on Dathomir and taken by the Nightsisters after a raid on her home village. They shaped her, and she grew strong in the Force, becoming a powerful and feared seer. She reveled in her power until she met a man named Oloric, with whom she had a daughter, Vallah. This love softened her and created a conflict with her coven's dark ways.
 
 This conflict culminated in a disaster where she was forced to kill Oloric to save their daughter. Hollowed by grief, she distanced herself from her coven. Years later, she was roused by the Force to save her daughter during childbirth. She staged a battle, striking her daughter non-fatally to sever her from the coven, and fled with her newborn grandson, Lyrus.
