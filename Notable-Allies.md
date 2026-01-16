@@ -1,5 +1,3 @@
-# **Notable Allies & Dramatis Personae**
-
 This section catalogs the individuals who have aided, or are currently allied with, the crew of the *Venture*. 
 
 **[ [A](#a) | [C](#c) | [D](#d) | [G](#g) | [K](#k) | [M](#m) | [N](#n) | [S](#s) | [V](#v) ]**
