@@ -5,7 +5,7 @@ This section serves as a record of the various individuals and groups who have a
 ---
 
 <a name="g"></a>
-<img src="https://i.ibb.co/fGkqHKgF/Grist.png?cache=20250721" alt="Grist" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/fGkqHKgF/Grist.png?cache=20260116" alt="Grist" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Grist**
 
@@ -31,7 +31,8 @@ This section serves as a record of the various individuals and groups who have a
 ---
 
 <a name="s"></a>
-<img src="https://i.ibb.co/prdVMF2C/Sylas-Vex.png?cache=20250721" alt="Sylas Vex" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+
+<img src="https://i.ibb.co/prdVMF2C/Sylas-Vex.png?cache=20260116" alt="Sylas Vex" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Sylas Vex**
 
