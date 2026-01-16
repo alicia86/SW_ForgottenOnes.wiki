@@ -8,7 +8,7 @@ This section catalogs the individuals who have aided, or are currently allied wi
 
 <a name="a"></a>
 
-<img src="https://i.ibb.co/5Xsqzqdw/Arno-Skirata.png?cache=20260116" alt="Arno Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left">
+<img src="https://i.ibb.co/5Xsqzqdw/Arno-Skirata.png?cache=20260115" alt="Arno Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **Arno Skirata**
 * **Status:** Active | Clan Skirata
@@ -85,7 +85,7 @@ This section catalogs the individuals who have aided, or are currently allied wi
 
 <a name="n"></a>
 
-<img src="https://i.ibb.co/8DZQfJnS/Nadia-unarmored.png?cache=20250721" alt="Nadia Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left"><img src="https://i.ibb.co/tfvp149/Nadia-Skirata.png?cache=20260116" alt="Nadia Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="right">
+<img src="https://i.ibb.co/tfvp149/Nadia-Skirata.png?cache=20260115" alt="Nadia Skirata" style="width: 25%; margin-right: 10px;" width="25%" align="left">
 
 ### **[[Nadia Skirata]]**
 * **Status:** Active | Clan Skirata
