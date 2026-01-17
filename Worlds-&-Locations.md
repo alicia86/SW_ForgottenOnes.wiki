@@ -9,7 +9,7 @@ This gazetteer contains information on star systems, planets, moons, and other l
 
     *   **Region:** Outer Rim Territories
     *   **Sector:** Anoat Sector
-    *   **Primary Settlement:** [[Cloud City|Bespin#primary-settlement-profile-cloud-city]
+    *   **Primary Settlement:** [[Cloud City|Bespin#primary-settlement-profile-cloud-city]]
     *   **Notes:** A gas giant known for its Tibanna gas mining operations. Currently serves as the crew's primary destination and potential safe harbor under the protection of Ghurn Skirata. Nominally independent of Imperial control.
 
 ## K
