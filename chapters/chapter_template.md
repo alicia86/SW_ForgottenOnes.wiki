@@ -12,7 +12,10 @@ A narrative recap of the key plot points and cinematic highlights.
 ## **Dramatis Personae**
 * **Active PCs:** [[PC 1]], [[PC 2]]
 * **Notable NPCs:** [[NPC A]], [[NPC B]]
-* **First Appearances:** [[New NPC X]], [[New NPC Y]]
+---
+
+## **Event Log**
+* **[Event]:** [Details]
 
 ## **Key Revelations & Intel**
 Important breadcrumbs or world-building details discovered.
