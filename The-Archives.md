@@ -27,6 +27,11 @@ This section contains the solo "Bluebook" adventures for each character before t
 	>The crew awakens to a hostile breach in an unknown system. After repelling the boarders and rescuing Nadia Skirata and Misha Vorne from the *Aether*, the crew suffers their first casualty before retreating to the Kinooine system to recharge the ship’s depleted power cells.
 * **[[Chapter Two: Silent Drift|Chapter-02]]**
 	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch2_Silent-Drift.md)**
+        >As the crew recovers from the physical toll of stasis in the remote Kinooine system, they grapple with the staggering reality of their displacement through time and the rise of the Galactic Empire. Guided by Nadia Skirata, the *Venture* travels to Cloud City on Bespin to find safe harbor within the industrial district of Port Town. There, the crew forges a tense but necessary alliance with the pragmatic Ghurn Skirata, securing new identities and sanctuary in exchange for serving as specialized assets for the security firm Kando’s Coursers.
+
+---
+
+**Would you like me to use our updated template to compile the full log for Chapter 3: Beneath the Glare next?**
 * **Chapter Three: Beneath the Glare** (In Progress)
 	* **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch3_beneath-the-glare.md)**	
 	>Following their arrival at Cloud City, the crew of the *Venture* formally enters the employ of Ghurn Skirata as "special assets" for Kando's Coursers. Operation: Blind Sight is launched to investigate the **Gilded Grasp Collective**, a rival syndicate showing an aggressive interest in the crew's ancient vessel. Adopting the cover identities of a wealthy family—**Iyola (Tira Ves)**, her grandmother **Varda (Morra Narn)**, and their Mandalorian bodyguard **Wes (Kalen Rynn)**—the group infiltrates the opulent **Ruby Sun Lounge** in the Casino District. During a high-stakes "lover's quarrel" charade used as a distraction, Wes and Iyola successfully interrupted a private meeting between the Gran negotiator **Xylo** and a nervous contact named Koral, overhearing a tense discussion regarding missed payments and the oversight of an individual named Silas Vane.
