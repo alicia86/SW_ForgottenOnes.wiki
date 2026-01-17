@@ -18,7 +18,7 @@ Upon arrival at Bespin, the *Venture* is guided into a private industrial bay in
 ## **Dramatis Personae**
 
 * **Active PCs:** [[Wes Del-Fin]], [[Iyola Kett]], [[Vaeros Halcyon]], [[Varda Nisyren]]
-* **Notable NPCs:** [[Eve| The-Venture-&-Eve-AI#the-ai-eve]], [[Nadia Skirata]], [[Ghurn Skirata]], [[Serena Foss| Notable-Allies#serena-foss]], [[Arno Skirata| Notable-Allies#arno-skirata]], [[Kella Skirata|[ ](Notable-Allies#kella-skirata)]] 
+* **Notable NPCs:** [[Eve| The-Venture-&-Eve-AI#the-ai-eve]], [[Nadia Skirata]], [[Ghurn Skirata]], [[Serena Foss| Notable-Allies#serena-foss]], [[Arno Skirata| Notable-Allies#arno-skirata]], [[Kella Skirata|Notable-Allies#kella-skirata]] 
 
 ---
 
