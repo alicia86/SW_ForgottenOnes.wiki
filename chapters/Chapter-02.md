@@ -1,6 +1,6 @@
 # **Chapter 02: Silent Drift**
 
-**Location:** [[The Kinooine System|Worlds-%26-Locations#k]] / [[Bespin]]
+**Location:** [[The Kinooine System|Worlds-&-Locations#k]] / [[Bespin]]
 **Timeline:** 1-2 Days post-awakening
 
 **[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/FO_Ch2_Silent-Drift.md)**
@@ -18,7 +18,7 @@ Upon arrival at Bespin, the *Venture* is guided into a private industrial bay in
 ## **Dramatis Personae**
 
 * **Active PCs:** [[Wes Del-Fin]], [[Iyola Kett]], [[Vaeros Halcyon]], [[Varda Nisyren]]
-* **Notable NPCs:** [[Eve| The-Venture-&-Eve-AI#the-ai-eve]], [[Nadia Skirata]], [[Ghurn Skirata]], [[Serena Foss| Notable-Allies#serena-foss]], [[Arno Skirata| Notable-Allies#arno-skirata]], [[Kella Skirata| ]] 
+* **Notable NPCs:** [[Eve| The-Venture-&-Eve-AI#the-ai-eve]], [[Nadia Skirata]], [[Ghurn Skirata]], [[Serena Foss| Notable-Allies#serena-foss]], [[Arno Skirata| Notable-Allies#arno-skirata]], [[Kella Skirata|[ ](Notable-Allies#kella-skirata)]] 
 
 ---
 
@@ -30,7 +30,7 @@ Upon arrival at Bespin, the *Venture* is guided into a private industrial bay in
 * **Briefing from Nadia:** After receiving medical treatment, Nadia explains the state of the galaxy. She describes the Empire's iron grip, the dissolution of the Senate, and the rise of a nascent Rebellion.
 * **Arrival at Bespin:** Guided by Nadia’s navigation data, the *Venture* arrives at Cloud City. To avoid Imperial customs, they utilize a private docking code to enter a fortified hangar in [[Port Town| Bespin#district-port-town]].
 * **The Skirata Pact:** The crew meets Ghurn Skirata at the [[Kando's Coursers| Clan-Skirata#kandos-coursers]] compound. Ghurn provides medical care for Nadia and offers the crew sanctuary and forged Imperial "Chain Codes" in exchange for their cooperation and technical services.
-* **The Velvet Hammer:** The crew meets Serena Foss, who begins the process of converting their [[Sleeper Gemstones| Significant-Artifacts#the-sleepers-gemstones]] into local currency and establishing their cover identities as agency contractors.
+* **The Velvet Hammer:** The crew meets Serena Foss, who begins the process of converting their [[Sleeper Gemstones| Significant-Artifacts-&-Devices#the-sleepers-gemstones]] into local currency and establishing their cover identities as agency contractors.
 
 ## **Key Revelations & Intel**
 
@@ -42,7 +42,7 @@ Upon arrival at Bespin, the *Venture* is guided into a private industrial bay in
 ## **Milestones & Logistics**
 
 * **Leveling Status:** Progression ongoing.
-* **Acquired Items:** [[Significant-Artifacts#the-wrangler| The "Wrangler"]], Forged Imperial Chain Codes, 500 Credits (Initial Stipend).
+* **Acquired Items:** [[The "Wrangler"|Significant-Artifacts-&-Devices#the-wrangler-nanite-swarm-controller]], Forged Imperial Chain Codes, 500 Credits (Initial Stipend).
 * **Vessel/Base Status:** [[Venture| The-Venture-&-Eve-AI]] is being assessed and repaired. The crew is currently housed in the Skirata Compound aboard the *Atin Oya'ka*.
 
 ---
