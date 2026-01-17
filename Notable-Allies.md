@@ -62,7 +62,7 @@ This section catalogs the individuals who have aided, or are currently allied wi
 ### **Kella Skirata**
 * **Status:** Active | [[Clan-Skirata]]
 * **Role:** Enforcer
-* **Description:** A disciplined Mandalorian warrior and full member of the clan. Kella is known for a professional demeanor that is often described as harsh or devoid of warmth, frequently communicating through a sharp, vocoder-filtered voice. She serves as a tactical guide and guard for "special assets," ensuring that protocols are strictly maintained and diversions are kept to a minimum.<br clear="left"/>
+* **Description:** A disciplined Mandalorian warrior known for a professional demeanor that is often described as harsh or devoid of warmth, frequently communicating through a sharp, vocoder-filtered voice. She serves as a tactical guide and guard for "special assets," ensuring that protocols are strictly maintained and diversions are kept to a minimum.<br clear="left"/>
 
 ### **Kiera Skirata**
 * **Status:** Active | [[Clan-Skirata]]
