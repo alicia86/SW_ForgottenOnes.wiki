@@ -15,7 +15,7 @@ The *Venture* is a highly specialized, customized vessel discovered by its curre
 
 ### **Hull and Design**
 
-The ship is approximately **75 meters in length**, placing it in the light cruiser or heavy transport category. Its hull is remarkably durable, designed to withstand the rigors of multi-decade drift in deep space. It features **foldable solar energy collectors** which serve as a critical secondary power source, allowing the ship to maintain life support and AI functions indefinitely when positioned near a star.
+The ship is approximately **85 meters in length**, placing it in the light cruiser or heavy transport category. Its hull is remarkably durable, designed to withstand the rigors of multi-decade drift in deep space. It features **foldable solar energy collectors** which serve as a critical secondary power source, allowing the ship to maintain life support and AI functions indefinitely when positioned near a star.
 
 ### **Propulsion and Power**
 
