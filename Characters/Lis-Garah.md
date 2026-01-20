@@ -48,4 +48,20 @@ The boots themselves are sleek and ergonomic, with polished durasteel plates cov
 *   **Graviton™ Leap:** **Once per encounter**, as a **Standard Action**, Lis can charge the boots to gain a fly speed of **6 squares** for the remainder of his turn. He must end his movement on a solid surface, or he will fall at the end of his turn.
 
 ---
-## **Stasis Wound:**
+## **Stasis Wound: The Overload Echo**
+
+### **Narrative Description**
+The event that nearly claimed your life didn't leave a scar of heat or metal, but an echo of pure, violent energy. You carry a "static" within you—a residual hum that vibrates in your marrow whenever you are near high-output machinery or intense power grids. To you, the world is no longer silent; it is a cacophony of hidden currents and magnetic pulses that can sometimes become a deafening roar.
+
+This internal resonance has made you a lightning rod for the systems you love. You can feel the "heartbeat" of a machine, sensing where the power flows and where it breaks before a diagnostic terminal even flickers. By aligning your own "echo" with a device, you can force it to perform beyond its physical limits, coaxing a surge of brilliance from even the most stubborn engine.
+
+But this alignment is a dangerous bridge. The energy that nearly unmade you is always looking for a way out. Pushing a machine too hard forces that static to surge through your own nerves, leaving you physically jolted and mentally drained, a reminder that you are a biological creature living in a world of high-voltage ghosts.
+
+### **Mechanical Effects**
+This condition represents the permanent neurological damage caused by acute energy saturation.
+
+*   **Machine Whispers:** The constant "hum" of technology is distracting. Lis suffers a persistent **-2 penalty on Initiative checks and Perception checks** when within 6 squares of an active power source (starship engines, industrial droids, or large consoles).
+
+**System Surge:** Lis can align his internal "static" with a machine to pull off an impossible fix.
+*   **Benefit**: Once per encounter, as a **Free Action** after making a **Mechanics or Use Computer** check (but before the outcome is narrated), Lis may **re-roll** the check, keeping the better of the two results.
+*   **Cost**: **Regardless of the outcome**, the feedback from the machine causes him to move **-1 step** down the Condition Track. This is a **Persistent Condition** and requires an extended rest (8 hours) to remove.
