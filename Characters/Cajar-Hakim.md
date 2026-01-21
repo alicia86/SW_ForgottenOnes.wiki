@@ -38,4 +38,19 @@ A simple, dark grey cloak of a heavy, durable weave, recovered from the body of 
 *   **Communion of the Fallen:** In a moment of crisis, the echoes of those who died protecting others can intervene through Cajar. Once per encounter, as a **Reaction**, when an ally within 6 squares takes damage that would cause them to move down the Condition Track, Cajar can choose to take that damage himself. The ally takes no damage and does not move down the Condition Track. Cajar takes the full damage rolled. If this damage would cause Cajar to move down the Condition Track, he can spend a Force Point to reduce the damage he takes by 5.
 
 ---
-## **Stasis Wound:**
+
+## **Stasis Wound: The Sympathetic Burden**
+
+### **Narrative Description**
+The event that claimed your previous life left a hollow ache where your connection to the Living Force used to be. It is no longer a quiet intuition; it has become a heavy, physical weight. You feel the vitality and the suffering of others as if it were a shadow cast upon your own skin. When those around you bleed or burn, your own nerves hum with a phantom reflection of that pain, making it difficult to maintain the clinical detachment you were trained for.
+
+This burden, however, has given you an unprecedented grip on the threads of life. You can perceive the "fraying" of a soul before the body fails. In moments of dire need, you can reach out and act as an anchor, tethering a dying comrade to your own life-force to keep them from drifting away. But you know that to act as an anchor is to let the tide of their trauma wash over you, leaving your own spirit exhausted and your body trembling from the borrowed weight of another’s end.
+
+### **Mechanical Effects**
+This condition represents the permanent empathetic overload caused by cellular and psychic exposure.
+
+*   **The Agony Echo:** Being in close proximity to extreme suffering is physically taxing for Cajar. He suffers a persistent **-2 penalty to his Fortitude and Will Defense** whenever he is within 6 squares of a creature that is at 0 Hit Points or is at the bottom of the Condition Track.
+
+**The Life-Thread Anchor:** Cajar can share his own vitality to pull an ally back from the brink of death.
+*   **Benefit:** Once per encounter, as a **Standard Action**, Cajar can target one ally within reach who is at 0 Hit Points and dying. That ally is immediately stabilized, regains Hit Points equal to their **Constitution score**, and moves **+2 steps up the Condition Track**.
+*   **Cost:** **Regardless of the outcome**, Cajar’s own system suffers from the empathetic feedback. He immediately moves **-1 step down the Condition Track**. This is a **Persistent Condition** and requires an extended rest (8 hours) to remove.
