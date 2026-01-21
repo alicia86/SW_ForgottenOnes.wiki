@@ -52,5 +52,6 @@ This condition represents the permanent empathetic overload caused by cellular a
 *   **Aura of the Grave:** Your presence is subconsciously unsettling to the living. Cajar suffers a persistent **-2 penalty on all Persuasion checks** to change the attitude of a creature or to perform a positive social interaction. This does not apply to Intimidate or Deception.
 
 **The Life-Thread Anchor:** Cajar can share his own vitality to pull an ally back from the brink of death.
-*   **Benefit:** Once per encounter, as a **Standard Action**, Cajar can target one living creature within a squares who is at 0 Hit Points and dying. That being is immediately stabilized, regains Hit Points equal to their **Constitution score**, and moves **+2 steps up the Condition Track**.
+*   **Benefit:** Once per encounter, as a **Standard Action**, Cajar can target one living creature within a squares who is at 0 Hit Points and dying. He must reach the dead creature 
+within 1 round of its death to revive it. That being is immediately stabilized, regains Hit Points equal to their **Constitution score**, and moves **+2 steps up the Condition Track**.
 *   **Cost:** **Regardless of the outcome**, Cajar’s own system suffers from the empathetic feedback. He immediately moves **-1 step down the Condition Track**. This is a **Persistent Condition** and requires an extended rest (8 hours) to remove.
