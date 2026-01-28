@@ -13,6 +13,7 @@ This gazetteer contains information on star systems, planets, moons, and other l
 
 ## D
 ### **DREVA SECTOR (RELIC-4)]**
+<img height="150" alt="image" src="https://github.com/user-attachments/assets/e301b401-8dd6-4c05-ae47-409e802adc75" />
 
 *   **Region:** Outer Rim Territories / Wild Space Fringe.
 *   **Sector Classification:** Stellar Graveyard / High-Hazard Navigation Zone.
