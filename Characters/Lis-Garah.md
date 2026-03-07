@@ -28,10 +28,6 @@ Despite his genius, Lis has a profound disdain for bureaucracy and paperwork, vi
 
 ---
 
-Excellent additions. The description and mechanics have been updated to reflect these details.
-
----
-
 ## **Signature Item: Graviton™ Boots**
 ### **Lore & Description**
 A product of the High Republic's technological optimism, the **Graviton™ Boots** are a marvel of advanced repulsorlift and gravitic-field technology. Marketed by the ambitious *Stellar Innovations, Inc.* as the "future of movement," these boots were initially tested as a prototype solution for high-altitude construction crews working on the majestic **Starlight Beacon**. While effective, the boots proved far too costly for mass production, and a general recall was issued.
