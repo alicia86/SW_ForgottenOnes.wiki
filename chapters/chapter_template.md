@@ -1,30 +1,61 @@
-# **Chapter [XX]: [Chapter Title]**
-**Location:** [[Primary Location Name]]
-**Timeline:** [Approximate in-game time elapsed]
+# **Chapter [XX]: [Title]**
 
-**[Full Log](https://github.com/alicia86/SW_ForgottenOnes/blob/main/Chapter_Logs/[chapter.md])**
+**Location:** [[Primary Location]]
+**Timeline:** [Time Elapsed]
+
+**[Full Log]([URL])**
 
 ---
 
-## **Summary**
-A narrative recap of the key plot points and cinematic highlights.
+## **Extended Narrative Log**
+
+### **I. [Scene Title]**
+[Detailed narrative recap...]
+
+### **II. [Scene Title]**
+[Detailed narrative recap...]
+
+### **III. [Scene Title]**
+[Detailed narrative recap...]
+
+---
 
 ## **Dramatis Personae**
+
 * **Active PCs:** [[PC 1]], [[PC 2]]
-* **Notable NPCs:** [[NPC A]], [[NPC B]]
+* **Notable NPCs:** * [[NPC A]]
+    * [[NPC B]]
+
 ---
 
 ## **Event Log**
-* **[Event]:** [Details]
 
-## **Key Revelations & Intel**
-Important breadcrumbs or world-building details discovered.
-* **[Subject]:** [Details] 
-
-## **Milestones & Logistics**
-* **Leveling Status:** [e.g., Level Up reached / Progression ongoing]
-* **Acquired Items:** [[Significant Item]], [Credits/Assets]
-* **Vessel/Base Status:** [Current state of the Venture or Skirata Compound]
+* **[Title]:** [Key action or development.]
+* **[Title]:** [Key action or development.]
 
 ---
+
+## **Key Revelations & Intel**
+
+* **[Subject]:** [Specific discovery.]
+* **[Subject]:** [Specific discovery.]
+
+---
+
+## **Historical & Current Events Context**
+
+* **[Lore Point]:** [Context provided during the chapter.]
+* **[Lore Point]:** [Context provided during the chapter.]
+
+---
+
+## **Milestones & Logistics**
+
+* **Leveling Status:** [Progression]
+* **Acquired Items:** * [[Significant Item]]
+    * [Currency/Assets]
+* **Vessel/Base Status:** [State of the Venture or Base]
+
+---
+
 **[[Previous Chapter]]** | **[[Next Chapter]]**
