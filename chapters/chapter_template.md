@@ -21,10 +21,11 @@
 ---
 
 ## **Dramatis Personae**
-
-* **Active PCs:** [[PC 1]], [[PC 2]]
-* **Notable NPCs:** * [[NPC A]]
-    * [[NPC B]]
+### **Active PCs:** 
+* [[PC 1]]
+* [[PC 2]]
+### **Notable NPCs:** 
+* [[NPC A]]: NPC activity or story line advancement information will go here
 
 ---
 
